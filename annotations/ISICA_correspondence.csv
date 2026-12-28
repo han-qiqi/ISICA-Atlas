@@ -1,0 +1,818 @@
+Component,DominantNetwork,DominantNetworkPercent,DominantSplitLabel,DominantSplitLabelName,DominantSplitFullName,DominantSplitPercent,NetworkTie,SplitTie
+1,Yeo7: default,80.1313628899836,47,7Networks_RH_Default_Par,parietal,100,0,0
+1,Yeo17: default A,44.3231441048035,103,17Networks_RH_DefaultA_IPL,inferior parietal lobule,100,0,0
+2,Yeo7: control,51.1551155115512,40,7Networks_RH_Cont_Par,parietal,100,0,0
+2,Yeo17: control B,82.2222222222222,96,17Networks_RH_ContB_IPL,inferior parietal lobule,100,0,0
+3,Yeo7: somatomotor,59.2216582064298,2,7Networks_LH_SomMot,somatomotor,98.8571,0,0
+3,Yeo17: somatomotor A,53.1073446327684,6,17Networks_LH_SomMotA,somatomotor A,98.9362,0,0
+4,Yeo7: salience / ventral attention,77.4480712166172,6,7Networks_LH_SalVentAttn_ParOper,parietal operculum,95.7854,0,0
+4,Yeo17: salience / ventral attention A,62.2222222222222,18,17Networks_LH_SalVentAttnA_ParOper,parietal operculum,97.9167,0,0
+5,Yeo7: default,100,47,7Networks_RH_Default_Par,parietal,100,0,0
+5,Yeo17: default A,95.850622406639,103,17Networks_RH_DefaultA_IPL,inferior parietal lobule,100,0,0
+6,Yeo7: dorsal attention,47.9591836734694,29,7Networks_RH_DorsAttn_Post,posterior,100,0,0
+6,Yeo17: control A,69.3548387096774,90,17Networks_RH_ContA_Temp,temporal,100,0,0
+7,AAL3: Cerebellum_Crus1_R,54.4041450777202,-,-,-,-,0,-
+8,Yeo7: control,30.5475504322767,40,7Networks_RH_Cont_Par,parietal,100,0,0
+8,Yeo17: control A,34.0482573726542,91,17Networks_RH_ContA_IPS,intraparietal sulcus,100,0,0
+9,Yeo7: dorsal attention,62.2673434856176,29,7Networks_RH_DorsAttn_Post,posterior,99.7283,0,0
+9,Yeo17: dorsal attention B,70.2702702702703,72,17Networks_RH_DorsAttnB_PostC,post central,97.6923,0,0
+10,Yeo7: dorsal attention,63.4429400386847,29,7Networks_RH_DorsAttn_Post,posterior,100,0,0
+10,Yeo17: dorsal attention A,50.9852216748768,70,17Networks_RH_DorsAttnA_SPL,superior parietal lobule,100,0,0
+11,Yeo7: default,99.1891891891892,23,7Networks_LH_Default_Temp,temporal,100,0,0
+11,Yeo17: default B,81.6,49,17Networks_LH_DefaultB_Temp,temporal,100,0,0
+12,Yeo7: default,99.1379310344828,24,7Networks_LH_Default_PFC,prefrontal cortex,100,0,0
+12,Yeo17: default B,100,53,17Networks_LH_DefaultB_PFCv,ventral prefrontal cortex,100,0,0
+13,Yeo7: default,90.4522613065327,22,7Networks_LH_Default_Par,parietal,100,0,0
+13,Yeo17: default A,79.8657718120805,45,17Networks_LH_DefaultA_IPL,inferior parietal lobule,100,0,0
+14,Yeo7: dorsal attention,94.980694980695,29,7Networks_RH_DorsAttn_Post,posterior,100,0,0
+14,Yeo17: dorsal attention A,89.7887323943662,70,17Networks_RH_DorsAttnA_SPL,superior parietal lobule,89.8039,0,0
+15,Yeo7: default,77.6632302405498,48,7Networks_RH_Default_Temp,temporal,100,0,0
+15,Yeo17: temporal parietal,50.761421319797,114,17Networks_RH_TempPar,temporal parietal,100,0,0
+16,Yeo7: control,64.1196013289037,13,7Networks_LH_Cont_Par,parietal,100,0,0
+16,Yeo17: control A,95.6953642384106,32,17Networks_LH_ContA_IPS,intraparietal sulcus,100,0,0
+17,Yeo7: visual,66.5384615384615,27,7Networks_RH_Vis,visual,100,0,0
+17,Yeo17: dorsal attention A,59.0078328981723,69,17Networks_RH_DorsAttnA_ParOcc,parietal occipital,58.8496,0,0
+18,Yeo7: default,60.655737704918,24,7Networks_LH_Default_PFC,prefrontal cortex,100,0,0
+18,Yeo17: default B,78.6729857819905,53,17Networks_LH_DefaultB_PFCv,ventral prefrontal cortex,100,0,0
+19,Yeo7: default,82.5925925925926,24,7Networks_LH_Default_PFC,prefrontal cortex,100,0,0
+19,Yeo17: default B,57.9646017699115,51,17Networks_LH_DefaultB_PFCd,dorsal prefrontal cortex,100,0,0
+20,Yeo7: control,99.7297297297297,43,7Networks_RH_Cont_PFCl,lateral prefrontal cortex,100,0,0
+20,Yeo17: control B,98.961937716263,97,17Networks_RH_ContB_PFCld,lateral dorsal prefrontal cortex,100,0,0
+21,Yeo7: visual,100,27,7Networks_RH_Vis,visual,100,0,0
+21,Yeo17: central visual,100,59,17Networks_RH_VisCent_ExStr,extrastriate cortex,100,0,0
+22,Yeo7: visual,97.3988439306358,27,7Networks_RH_Vis,visual,52.9674,0,0
+22,Yeo17: central visual,63.2231404958678,2,17Networks_LH_VisCent_ExStr,extrastriate cortex,61.1111,0,0
+23,Yeo7: default,98.8066825775656,23,7Networks_LH_Default_Temp,temporal,100,0,0
+23,Yeo17: default B,78.1437125748503,49,17Networks_LH_DefaultB_Temp,temporal,100,0,0
+24,Yeo7: control,69.2041522491349,14,7Networks_LH_Cont_Temp,temporal,100,0,0
+24,Yeo17: control B,88.1443298969072,37,17Networks_LH_ContB_Temp,temporal,100,0,0
+25,Yeo7: somatomotor,100,28,7Networks_RH_SomMot,somatomotor,77.1346,0,0
+25,Yeo17: somatomotor A,100,63,17Networks_RH_SomMotA,somatomotor A,77.1014,0,0
+26,AAL3: Cerebellum_Crus2_L,62.6086956521739,-,-,-,-,0,-
+27,Yeo7: somatomotor,89.8305084745763,2,7Networks_LH_SomMot,somatomotor,100,0,0
+27,Yeo17: somatomotor B,86.9444444444444,10,17Networks_LH_SomMotB_Aud,auditory,94.8882,0,0
+28,Yeo7: dorsal attention,81.8930041152263,31,7Networks_RH_DorsAttn_PrCv,precentral ventral,100,0,0
+28,Yeo17: control A,76.1467889908257,93,17Networks_RH_ContA_PFCl,lateral prefrontal cortex,100,0,0
+29,Yeo7: dorsal attention,44.6009389671362,29,7Networks_RH_DorsAttn_Post,posterior,100,0,0
+29,Yeo17: dorsal attention A,53.3333333333333,69,17Networks_RH_DorsAttnA_ParOcc,parietal occipital,100,0,0
+30,AAL3: Cerebellum_Crus2_L,31.3471502590674,-,-,-,-,0,-
+31,Yeo7: default,100,24,7Networks_LH_Default_PFC,prefrontal cortex,100,0,0
+31,Yeo17: default B,100,53,17Networks_LH_DefaultB_PFCv,ventral prefrontal cortex,100,0,0
+32,Yeo7: somatomotor,67.1875,28,7Networks_RH_SomMot,somatomotor,100,0,0
+32,Yeo17: somatomotor A,55.9670781893004,63,17Networks_RH_SomMotA,somatomotor A,100,0,0
+33,Yeo7: dorsal attention,37.9310344827586,3,7Networks_LH_DorsAttn_Post,posterior,100,0,0
+33,Yeo17: control A,67.1111111111111,31,17Networks_LH_ContA_Temp,temporal,100,0,0
+34,Yeo7: default,99.4324631101021,22,7Networks_LH_Default_Par,parietal,100,0,0
+34,Yeo17: default A,58.8662790697674,45,17Networks_LH_DefaultA_IPL,inferior parietal lobule,100,0,0
+35,Yeo7: visual,100,27,7Networks_RH_Vis,visual,99.697,0,0
+35,Yeo17: central visual,100,59,17Networks_RH_VisCent_ExStr,extrastriate cortex,99.687,0,0
+36,AAL3: Cerebellum_Crus2_L,50.9186351706037,-,-,-,-,0,-
+37,Yeo7: dorsal attention,52.317880794702,3,7Networks_LH_DorsAttn_Post,posterior,100,0,0
+37,Yeo17: control A,81.0945273631841,31,17Networks_LH_ContA_Temp,temporal,100,0,0
+38,Yeo7: dorsal attention,57.2916666666667,3,7Networks_LH_DorsAttn_Post,posterior,100,0,0
+38,Yeo17: control C,26.1146496815287,43,17Networks_LH_ContC_pCun,precuneus,100,0,0
+39,Yeo7: somatomotor,92.8270042194093,28,7Networks_RH_SomMot,somatomotor,86.0606,0,0
+39,Yeo17: temporal parietal,51.0516252390057,114,17Networks_RH_TempPar,temporal parietal,88.015,0,0
+40,Yeo7: visual,96.4383561643836,1,7Networks_LH_Vis,visual,99.1477,0,0
+40,Yeo17: peripheral visual,46.1538461538462,5,17Networks_LH_VisPeri_ExStrSup,extra-striate superior,100,0,0
+41,Yeo7: somatomotor,100,28,7Networks_RH_SomMot,somatomotor,78.8168,0,0
+41,Yeo17: somatomotor A,100,63,17Networks_RH_SomMotA,somatomotor A,78.9675,0,0
+42,Yeo7: somatomotor,42.4175824175824,28,7Networks_RH_SomMot,somatomotor,100,0,0
+42,Yeo17: temporal parietal,89.9830220713073,114,17Networks_RH_TempPar,temporal parietal,100,0,0
+43,Yeo7: default,91.9491525423729,24,7Networks_LH_Default_PFC,prefrontal cortex,100,0,0
+43,Yeo17: default B,82.2485207100592,52,17Networks_LH_DefaultB_PFCl,lateral prefrontal cortex,100,0,0
+44,AAL3: Cerebellum_Crus2_L,62.7340823970037,-,-,-,-,0,-
+45,Yeo7: dorsal attention,80.3827751196172,3,7Networks_LH_DorsAttn_Post,posterior,100,0,0
+45,Yeo17: dorsal attention A,70.2380952380952,13,17Networks_LH_DorsAttnA_SPL,superior parietal lobule,80.791,0,0
+46,Yeo7: visual,99.8,1,7Networks_LH_Vis,visual,100,0,0
+46,Yeo17: peripheral visual,72.9113924050633,5,17Networks_LH_VisPeri_ExStrSup,extra-striate superior,100,0,0
+47,Yeo7: salience / ventral attention,82,10,7Networks_LH_SalVentAttn_Med,medial,91.0569,0,0
+47,Yeo17: salience / ventral attention A,91.4529914529915,22,17Networks_LH_SalVentAttnA_FrMed,frontal medial,89.7196,0,0
+48,Yeo7: control,57.3553719008264,40,7Networks_RH_Cont_Par,parietal,100,0,0
+48,Yeo17: control B,28.3298097251586,96,17Networks_RH_ContB_IPL,inferior parietal lobule,100,0,0
+49,Yeo7: somatomotor,98.6873508353222,2,7Networks_LH_SomMot,somatomotor,57.0738,0,0
+49,Yeo17: somatomotor B,98.3310152990264,7,17Networks_LH_SomMotB_Cent,central,47.2419,0,0
+50,Yeo7: somatomotor,100,2,7Networks_LH_SomMot,somatomotor,100,0,0
+50,Yeo17: somatomotor A,100,6,17Networks_LH_SomMotA,somatomotor A,100,0,0
+51,Yeo7: dorsal attention,46.8421052631579,5,7Networks_LH_DorsAttn_PrCv,precentral ventral,100,0,0
+51,Yeo17: control A,64.2424242424242,34,17Networks_LH_ContA_PFCl,lateral prefrontal cortex,100,0,0
+52,Yeo7: somatomotor,74.4186046511628,28,7Networks_RH_SomMot,somatomotor,100,0,0
+52,Yeo17: somatomotor B,45,64,17Networks_RH_SomMotB_Cent,central,92.5926,0,0
+53,Yeo7: somatomotor,100,2,7Networks_LH_SomMot,somatomotor,58.4211,0,0
+53,Yeo17: somatomotor A,100,6,17Networks_LH_SomMotA,somatomotor A,58.4211,0,0
+54,Yeo7: visual,100,27,7Networks_RH_Vis,visual,100,0,0
+54,Yeo17: central visual,66.1577608142494,59,17Networks_RH_VisCent_ExStr,extrastriate cortex,100,0,0
+55,Yeo7: dorsal attention,70.8955223880597,3,7Networks_LH_DorsAttn_Post,posterior,99.2982,0,0
+55,Yeo17: dorsal attention A,75.1269035532995,13,17Networks_LH_DorsAttnA_SPL,superior parietal lobule,99.6622,0,0
+56,Yeo7: visual,58.3756345177665,27,7Networks_RH_Vis,visual,100,0,0
+56,Yeo17: peripheral visual,44.8019801980198,62,17Networks_RH_VisPeri_ExStrSup,extra-striate superior,100,0,0
+57,Yeo7: default,100,24,7Networks_LH_Default_PFC,prefrontal cortex,100,0,0
+57,Yeo17: default B,100,51,17Networks_LH_DefaultB_PFCd,dorsal prefrontal cortex,100,0,0
+58,Yeo7: visual,99.6108949416342,1,7Networks_LH_Vis,visual,100,0,0
+58,Yeo17: peripheral visual,95.2789699570815,5,17Networks_LH_VisPeri_ExStrSup,extra-striate superior,100,0,0
+59,Yeo7: visual,100,1,7Networks_LH_Vis,visual,97.5362,0,0
+59,Yeo17: central visual,100,2,17Networks_LH_VisCent_ExStr,extrastriate cortex,96.9231,0,0
+60,Yeo7: salience / ventral attention,40.6050955414013,32,7Networks_RH_SalVentAttn_TempOccPar,temporal occipital parietal,99.6078,0,0
+60,Yeo17: temporal parietal,53.2743362831858,114,17Networks_RH_TempPar,temporal parietal,88.7043,0,0
+61,Yeo7: salience / ventral attention,38.28125,10,7Networks_LH_SalVentAttn_Med,medial,100,0,0
+61,Yeo17: dorsal attention B,40.2061855670103,16,17Networks_LH_DorsAttnB_FEF,frontal eye fields,100,0,0
+62,Yeo7: somatomotor,78.0246913580247,28,7Networks_RH_SomMot,somatomotor,100,0,0
+62,Yeo17: somatomotor B,74.8091603053435,67,17Networks_RH_SomMotB_Aud,auditory,64.966,0,0
+63,Yeo7: somatomotor,100,2,7Networks_LH_SomMot,somatomotor,100,0,0
+63,Yeo17: somatomotor A,100,6,17Networks_LH_SomMotA,somatomotor A,100,0,0
+64,Yeo7: default,89.8058252427185,48,7Networks_RH_Default_Temp,temporal,100,0,0
+64,Yeo17: control B,79.2899408284024,95,17Networks_RH_ContB_Temp,temporal,100,0,0
+65,Yeo7: visual,100,1,7Networks_LH_Vis,visual,100,0,0
+65,Yeo17: central visual,89.8395721925134,2,17Networks_LH_VisCent_ExStr,extrastriate cortex,97.3214,0,0
+66,Yeo7: dorsal attention,100,3,7Networks_LH_DorsAttn_Post,posterior,100,0,0
+66,Yeo17: dorsal attention A,58.5903083700441,13,17Networks_LH_DorsAttnA_SPL,superior parietal lobule,100,0,0
+67,Yeo7: somatomotor,96.3206307490145,28,7Networks_RH_SomMot,somatomotor,54.0246,0,0
+67,Yeo17: somatomotor B,81.4671814671815,64,17Networks_RH_SomMotB_Cent,central,58.0569,0,0
+68,Yeo7: dorsal attention,66.1290322580645,3,7Networks_LH_DorsAttn_Post,posterior,100,0,0
+68,Yeo17: dorsal attention A,69.4006309148265,11,17Networks_LH_DorsAttnA_TempOcc,temporal occipital,100,0,0
+69,Yeo7: visual,91.9587628865979,1,7Networks_LH_Vis,visual,99.7758,0,0
+69,Yeo17: dorsal attention A,55.2552552552552,12,17Networks_LH_DorsAttnA_ParOcc,parietal occipital,91.3043,0,0
+70,Yeo7: control,53.3980582524272,19,7Networks_LH_Cont_pCun,precuneus,71.8182,0,0
+70,Yeo17: control C,97.3770491803279,43,17Networks_LH_ContC_pCun,precuneus,60.6061,0,0
+71,Yeo7: default,72.0472440944882,22,7Networks_LH_Default_Par,parietal,100,0,0
+71,Yeo17: default A,49.7596153846154,45,17Networks_LH_DefaultA_IPL,inferior parietal lobule,100,0,0
+72,Yeo7: dorsal attention,60.8208955223881,29,7Networks_RH_DorsAttn_Post,posterior,100,0,0
+72,Yeo17: dorsal attention B,66.8041237113402,72,17Networks_RH_DorsAttnB_PostC,post central,100,0,0
+73,Yeo7: somatomotor,43.9189189189189,2,7Networks_LH_SomMot,somatomotor,100,0,0
+73,Yeo17: salience / ventral attention A,34.5849802371541,18,17Networks_LH_SalVentAttnA_ParOper,parietal operculum,100,0,0
+74,Yeo7: control,71.6,16,7Networks_LH_Cont_PFCl,lateral prefrontal cortex,100,0,0
+74,Yeo17: control B,63.0434782608696,41,17Networks_LH_ContB_PFClv,lateral ventral prefrontal cortex,100,0,0
+75,Yeo7: dorsal attention,94.7552447552448,3,7Networks_LH_DorsAttn_Post,posterior,100,0,0
+75,Yeo17: dorsal attention A,83.7545126353791,11,17Networks_LH_DorsAttnA_TempOcc,temporal occipital,100,0,0
+76,Yeo7: dorsal attention,55.6291390728477,29,7Networks_RH_DorsAttn_Post,posterior,100,0,0
+76,Yeo17: temporal parietal,72.7586206896552,114,17Networks_RH_TempPar,temporal parietal,100,0,0
+77,AAL3: Cerebellum_Crus2_R,49.7975708502024,-,-,-,-,0,-
+78,Yeo7: dorsal attention,97.2943722943723,29,7Networks_RH_DorsAttn_Post,posterior,99.7775,0,0
+78,Yeo17: dorsal attention A,80.9448818897638,70,17Networks_RH_DorsAttnA_SPL,superior parietal lobule,99.8054,0,0
+79,Yeo7: default,99.7876857749469,23,7Networks_LH_Default_Temp,temporal,100,0,0
+79,Yeo17: default B,71.2788259958071,49,17Networks_LH_DefaultB_Temp,temporal,100,0,0
+80,Yeo7: control,81.3753581661891,43,7Networks_RH_Cont_PFCl,lateral prefrontal cortex,100,0,0
+80,Yeo17: control B,67.1378091872791,97,17Networks_RH_ContB_PFCld,lateral dorsal prefrontal cortex,100,0,0
+81,Yeo7: default,91.0798122065728,23,7Networks_LH_Default_Temp,temporal,100,0,0
+81,Yeo17: temporal parietal,66.5297741273101,57,17Networks_LH_TempPar,temporal parietal,100,0,0
+82,Yeo7: control,46.3114754098361,43,7Networks_RH_Cont_PFCl,lateral prefrontal cortex,100,0,0
+82,Yeo17: control B,37.6404494382022,97,17Networks_RH_ContB_PFCld,lateral dorsal prefrontal cortex,100,0,0
+83,Yeo7: salience / ventral attention,60.9375,37,7Networks_RH_SalVentAttn_Med,medial,100,0,0
+83,Yeo17: salience / ventral attention B,55.7522123893805,82,17Networks_RH_SalVentAttnB_PFCd,dorsal prefrontal cortex,100,0,0
+84,Yeo7: control,75.6227758007117,13,7Networks_LH_Cont_Par,parietal,100,0,0
+84,Yeo17: control B,44.8497854077253,38,17Networks_LH_ContB_IPL,inferior parietal lobule,100,0,0
+85,Yeo7: visual,98.2517482517483,27,7Networks_RH_Vis,visual,100,0,0
+85,Yeo17: peripheral visual,55.0877192982456,62,17Networks_RH_VisPeri_ExStrSup,extra-striate superior,100,0,0
+86,Yeo7: visual,98.7124463519313,27,7Networks_RH_Vis,visual,86.6667,0,0
+86,Yeo17: central visual,69.7074010327022,59,17Networks_RH_VisCent_ExStr,extrastriate cortex,81.7284,0,0
+87,Yeo7: default,100,24,7Networks_LH_Default_PFC,prefrontal cortex,100,0,0
+87,Yeo17: default B,97.4910394265233,51,17Networks_LH_DefaultB_PFCd,dorsal prefrontal cortex,100,0,0
+88,Yeo7: control,100,43,7Networks_RH_Cont_PFCl,lateral prefrontal cortex,100,0,0
+88,Yeo17: control B,96.9135802469136,97,17Networks_RH_ContB_PFCld,lateral dorsal prefrontal cortex,100,0,0
+89,Yeo7: default,100,23,7Networks_LH_Default_Temp,temporal,100,0,0
+89,Yeo17: default B,100,49,17Networks_LH_DefaultB_Temp,temporal,100,0,0
+90,Yeo7: visual,100,27,7Networks_RH_Vis,visual,99.1098,0,0
+90,Yeo17: central visual,99.8397435897436,59,17Networks_RH_VisCent_ExStr,extrastriate cortex,95.1846,0,0
+91,AAL3: Cerebellum_Crus1_L,82.2072072072072,-,-,-,-,0,-
+92,Yeo7: visual,98.0657640232108,1,7Networks_LH_Vis,visual,100,0,0
+92,Yeo17: central visual,93.304535637149,2,17Networks_LH_VisCent_ExStr,extrastriate cortex,100,0,0
+93,Yeo7: visual,100,1,7Networks_LH_Vis,visual,99.0083,0,0
+93,Yeo17: central visual,100,2,17Networks_LH_VisCent_ExStr,extrastriate cortex,88.1423,0,0
+94,Yeo7: visual,100,27,7Networks_RH_Vis,visual,100,0,0
+94,Yeo17: central visual,100,59,17Networks_RH_VisCent_ExStr,extrastriate cortex,100,0,0
+95,Yeo7: dorsal attention,53.9170506912442,4,7Networks_LH_DorsAttn_FEF,frontal eye fields,100,0,0
+95,Yeo17: dorsal attention B,57.1428571428571,16,17Networks_LH_DorsAttnB_FEF,frontal eye fields,98.913,0,0
+96,Yeo7: default,70.4166666666667,47,7Networks_RH_Default_Par,parietal,100,0,0
+96,Yeo17: default A,41.6842105263158,103,17Networks_RH_DefaultA_IPL,inferior parietal lobule,100,0,0
+97,Yeo7: control,42.0333839150228,13,7Networks_LH_Cont_Par,parietal,99.278,0,0
+97,Yeo17: control B,45.2380952380952,38,17Networks_LH_ContB_IPL,inferior parietal lobule,99.0431,0,0
+98,Yeo7: control,92.2680412371134,43,7Networks_RH_Cont_PFCl,lateral prefrontal cortex,100,0,0
+98,Yeo17: control B,47.9289940828402,98,17Networks_RH_ContB_PFClv,lateral ventral prefrontal cortex,100,0,0
+99,Yeo7: default,68.7407407407407,22,7Networks_LH_Default_Par,parietal,100,0,0
+99,Yeo17: default A,71.5596330275229,45,17Networks_LH_DefaultA_IPL,inferior parietal lobule,100,0,0
+100,Yeo7: dorsal attention,69.9421965317919,29,7Networks_RH_DorsAttn_Post,posterior,58.6777,0,0
+100,Yeo17: control C,89.8148148148148,43,17Networks_LH_ContC_pCun,precuneus,66.4948,0,0
+101,Yeo7: control,99.344262295082,16,7Networks_LH_Cont_PFCl,lateral prefrontal cortex,100,0,0
+101,Yeo17: control A,46.5968586387435,34,17Networks_LH_ContA_PFCl,lateral prefrontal cortex,100,0,0
+102,Yeo7: somatomotor,50.3828483920367,28,7Networks_RH_SomMot,somatomotor,100,0,0
+102,Yeo17: somatomotor B,45.5670103092784,64,17Networks_RH_SomMotB_Cent,central,63.3484,0,0
+103,Yeo7: dorsal attention,70.253164556962,29,7Networks_RH_DorsAttn_Post,posterior,100,0,0
+103,Yeo17: dorsal attention A,95.4022988505747,68,17Networks_RH_DorsAttnA_TempOcc,temporal occipital,100,0,0
+104,Yeo7: default,53.4814814814815,22,7Networks_LH_Default_Par,parietal,100,0,0
+104,Yeo17: default B,42.1965317919075,50,17Networks_LH_DefaultB_IPL,inferior parietal lobule,100,0,0
+105,Yeo7: control,64.0897755610973,16,7Networks_LH_Cont_PFCl,lateral prefrontal cortex,100,0,0
+105,Yeo17: default B,52.4804177545692,53,17Networks_LH_DefaultB_PFCv,ventral prefrontal cortex,100,0,0
+106,AAL3: Cerebellum_Crus2_R,47.2375690607735,-,-,-,-,0,-
+107,Yeo7: control,79.7356828193833,43,7Networks_RH_Cont_PFCl,lateral prefrontal cortex,100,0,0
+107,Yeo17: salience / ventral attention B,43.9189189189189,83,17Networks_RH_SalVentAttnB_PFCl,lateral prefrontal cortex,100,0,0
+108,Yeo7: somatomotor,57.5384615384615,2,7Networks_LH_SomMot,somatomotor,100,0,0
+108,Yeo17: dorsal attention B,50.1730103806228,16,17Networks_LH_DorsAttnB_FEF,frontal eye fields,100,0,0
+109,Yeo7: default,81.3953488372093,50,7Networks_RH_Default_PFCdPFCm,dorsal prefrontal cortex medial prefrontal cortex,100,0,0
+109,Yeo17: default B,55.6485355648536,109,17Networks_RH_DefaultB_PFCd,dorsal prefrontal cortex,100,0,0
+110,Yeo7: dorsal attention,66.793893129771,30,7Networks_RH_DorsAttn_FEF,frontal eye fields,100,0,0
+110,Yeo17: dorsal attention B,81.8604651162791,73,17Networks_RH_DorsAttnB_FEF,frontal eye fields,100,0,0
+111,Yeo7: default,63.7969094922737,48,7Networks_RH_Default_Temp,temporal,100,0,0
+111,Yeo17: temporal parietal,58.7131367292225,114,17Networks_RH_TempPar,temporal parietal,100,0,0
+112,AAL3: Cerebellum_Crus1_R,76.2013729977117,-,-,-,-,0,-
+113,Yeo7: control,95.2941176470588,43,7Networks_RH_Cont_PFCl,lateral prefrontal cortex,100,0,0
+113,Yeo17: control B,98.5559566787004,97,17Networks_RH_ContB_PFCld,lateral dorsal prefrontal cortex,100,0,0
+114,Yeo7: salience / ventral attention,97.9633401221996,32,7Networks_RH_SalVentAttn_TempOccPar,temporal occipital parietal,100,0,0
+114,Yeo17: salience / ventral attention A,93.681917211329,75,17Networks_RH_SalVentAttnA_ParOper,parietal operculum,100,0,0
+115,Yeo7: dorsal attention,87.9611650485437,3,7Networks_LH_DorsAttn_Post,posterior,100,0,0
+115,Yeo17: dorsal attention B,67.8846153846154,15,17Networks_LH_DorsAttnB_PostC,post central,100,0,0
+116,Yeo7: visual,100,1,7Networks_LH_Vis,visual,100,0,0
+116,Yeo17: central visual,100,2,17Networks_LH_VisCent_ExStr,extrastriate cortex,100,0,0
+117,Yeo7: salience / ventral attention,86.4583333333333,9,7Networks_LH_SalVentAttn_PFCl,lateral prefrontal cortex,100,0,0
+117,Yeo17: salience / ventral attention B,99.3610223642172,25,17Networks_LH_SalVentAttnB_PFCl,lateral prefrontal cortex,100,0,0
+118,Yeo7: default,59.4444444444444,24,7Networks_LH_Default_PFC,prefrontal cortex,100,0,0
+118,Yeo17: control B,47.7611940298507,41,17Networks_LH_ContB_PFClv,lateral ventral prefrontal cortex,100,0,0
+119,Yeo7: dorsal attention,100,29,7Networks_RH_DorsAttn_Post,posterior,99.8339,0,0
+119,Yeo17: dorsal attention A,99.232245681382,70,17Networks_RH_DorsAttnA_SPL,superior parietal lobule,100,0,0
+120,Yeo7: somatomotor,61.3114754098361,2,7Networks_LH_SomMot,somatomotor,100,0,0
+120,Yeo17: somatomotor B,50.8658008658009,7,17Networks_LH_SomMotB_Cent,central,78.2979,0,0
+121,Yeo7: somatomotor,89.5377128953771,28,7Networks_RH_SomMot,somatomotor,100,0,0
+121,Yeo17: somatomotor A,77.6595744680851,63,17Networks_RH_SomMotA,somatomotor A,100,0,0
+122,Yeo7: visual,100,27,7Networks_RH_Vis,visual,62.6851,0,0
+122,Yeo17: central visual,100,59,17Networks_RH_VisCent_ExStr,extrastriate cortex,58.75,0,0
+123,Yeo7: somatomotor,74,28,7Networks_RH_SomMot,somatomotor,100,0,0
+123,Yeo17: somatomotor A,74,63,17Networks_RH_SomMotA,somatomotor A,100,0,0
+124,Yeo7: default,66.6666666666667,22,7Networks_LH_Default_Par,parietal,100,0,0
+124,Yeo17: temporal parietal,50.2946954813359,57,17Networks_LH_TempPar,temporal parietal,100,0,0
+125,Yeo7: somatomotor,99.4444444444444,28,7Networks_RH_SomMot,somatomotor,100,0,0
+125,Yeo17: somatomotor A,98.6810551558753,63,17Networks_RH_SomMotA,somatomotor A,100,0,0
+126,Yeo7: dorsal attention,49.1921005385996,29,7Networks_RH_DorsAttn_Post,posterior,100,0,0
+126,Yeo17: control A,75.3799392097264,91,17Networks_RH_ContA_IPS,intraparietal sulcus,100,0,0
+127,Yeo7: dorsal attention,58.2860092927207,29,7Networks_RH_DorsAttn_Post,posterior,53.2329,0,0
+127,Yeo17: dorsal attention B,36.1313868613139,15,17Networks_LH_DorsAttnB_PostC,post central,57.0707,0,0
+128,Yeo7: somatomotor,52.1904761904762,2,7Networks_LH_SomMot,somatomotor,100,0,0
+128,Yeo17: somatomotor B,42.479674796748,10,17Networks_LH_SomMotB_Aud,auditory,97.1292,0,0
+129,Yeo7: somatomotor,95.364238410596,2,7Networks_LH_SomMot,somatomotor,99.3056,0,0
+129,Yeo17: somatomotor B,78.2407407407407,7,17Networks_LH_SomMotB_Cent,central,98.8166,0,0
+130,Yeo7: somatomotor,100,28,7Networks_RH_SomMot,somatomotor,100,0,0
+130,Yeo17: somatomotor A,100,63,17Networks_RH_SomMotA,somatomotor A,100,0,0
+131,Yeo7: dorsal attention,82.1510297482838,29,7Networks_RH_DorsAttn_Post,posterior,51.2535,0,0
+131,Yeo17: dorsal attention B,82.6972010178117,72,17Networks_RH_DorsAttnB_PostC,post central,58.7692,0,0
+132,Yeo7: default,82.8685258964143,24,7Networks_LH_Default_PFC,prefrontal cortex,100,0,0
+132,Yeo17: default B,65.0655021834061,52,17Networks_LH_DefaultB_PFCl,lateral prefrontal cortex,100,0,0
+133,Yeo7: somatomotor,92.0411985018727,2,7Networks_LH_SomMot,somatomotor,100,0,0
+133,Yeo17: somatomotor A,88.8671875,6,17Networks_LH_SomMotA,somatomotor A,100,0,0
+134,AAL3: Cerebellum_Crus2_L,64.0176600441501,-,-,-,-,0,-
+135,Yeo7: control,92.7392739273927,43,7Networks_RH_Cont_PFCl,lateral prefrontal cortex,100,0,0
+135,Yeo17: control B,90.4255319148936,97,17Networks_RH_ContB_PFCld,lateral dorsal prefrontal cortex,100,0,0
+136,Yeo7: dorsal attention,85,4,7Networks_LH_DorsAttn_FEF,frontal eye fields,100,0,0
+136,Yeo17: control A,54.1666666666667,33,17Networks_LH_ContA_PFCd,dorsal prefrontal cortex,100,0,0
+137,Yeo7: default,100,24,7Networks_LH_Default_PFC,prefrontal cortex,100,0,0
+137,Yeo17: default B,100,53,17Networks_LH_DefaultB_PFCv,ventral prefrontal cortex,100,0,0
+138,Yeo7: visual,100,1,7Networks_LH_Vis,visual,100,0,0
+138,Yeo17: central visual,100,2,17Networks_LH_VisCent_ExStr,extrastriate cortex,100,0,0
+139,Yeo7: default,78.6127167630058,48,7Networks_RH_Default_Temp,temporal,100,0,0
+139,Yeo17: temporal parietal,70.028818443804,114,17Networks_RH_TempPar,temporal parietal,100,0,0
+140,Yeo7: control,98.134328358209,16,7Networks_LH_Cont_PFCl,lateral prefrontal cortex,100,0,0
+140,Yeo17: salience / ventral attention B,99.1489361702128,25,17Networks_LH_SalVentAttnB_PFCl,lateral prefrontal cortex,100,0,0
+141,AAL3: Cerebellum_Crus1_L,40.9012131715771,-,-,-,-,0,-
+142,Yeo7: dorsal attention,90.7407407407407,4,7Networks_LH_DorsAttn_FEF,frontal eye fields,100,0,0
+142,Yeo17: dorsal attention B,91.044776119403,16,17Networks_LH_DorsAttnB_FEF,frontal eye fields,100,0,0
+143,Yeo7: default,77.2946859903382,48,7Networks_RH_Default_Temp,temporal,100,0,0
+143,Yeo17: default B,76.4227642276423,108,17Networks_RH_DefaultB_AntTemp,anterior temporal,100,0,0
+144,AAL3: Cerebellum_Crus2_L,60.6361829025845,-,-,-,-,0,-
+145,Yeo7: default,98.6754966887417,24,7Networks_LH_Default_PFC,prefrontal cortex,100,0,0
+145,Yeo17: control B,41.6216216216216,40,17Networks_LH_ContB_PFCl,lateral prefrontal cortex,93.5065,0,0
+146,Yeo7: somatomotor,97.4537037037037,2,7Networks_LH_SomMot,somatomotor,100,0,0
+146,Yeo17: somatomotor A,94.5036915504512,6,17Networks_LH_SomMotA,somatomotor A,100,0,0
+147,Yeo7: control,71.8918918918919,43,7Networks_RH_Cont_PFCl,lateral prefrontal cortex,100,0,0
+147,Yeo17: control A,73.8805970149254,93,17Networks_RH_ContA_PFCl,lateral prefrontal cortex,100,0,0
+148,Yeo7: somatomotor,89.8305084745763,2,7Networks_LH_SomMot,somatomotor,100,0,0
+148,Yeo17: somatomotor A,80.6451612903226,6,17Networks_LH_SomMotA,somatomotor A,100,0,0
+149,Yeo7: default,76.4044943820225,25,7Networks_LH_Default_pCunPCC,precuneus posterior cingulate cortex,66.1765,0,0
+149,Yeo17: default A,44.8717948717949,47,17Networks_LH_DefaultA_pCunPCC,precuneus posterior cingulate cortex,77.1429,0,0
+150,Yeo7: control,62.5,16,7Networks_LH_Cont_PFCl,lateral prefrontal cortex,100,0,0
+150,Yeo17: control B,61.878453038674,41,17Networks_LH_ContB_PFClv,lateral ventral prefrontal cortex,100,0,0
+151,Yeo7: somatomotor,82.9912023460411,2,7Networks_LH_SomMot,somatomotor,89.576,0,0
+151,Yeo17: somatomotor A,75.7800891530461,6,17Networks_LH_SomMotA,somatomotor A,92.3529,0,0
+152,Yeo7: default,100,24,7Networks_LH_Default_PFC,prefrontal cortex,100,0,0
+152,Yeo17: default A,97.8902953586498,48,17Networks_LH_DefaultA_PFCm,medial prefrontal cortex,100,0,0
+153,Yeo7: somatomotor,100,28,7Networks_RH_SomMot,somatomotor,100,0,0
+153,Yeo17: somatomotor B,100,64,17Networks_RH_SomMotB_Cent,central,100,0,0
+154,Yeo7: dorsal attention; control,47.7477477477478,3; 14,7Networks_LH_DorsAttn_Post; 7Networks_LH_Cont_Temp,posterior; temporal,100; 100,1,0
+154,Yeo17: control A,48.0769230769231,31,17Networks_LH_ContA_Temp,temporal,100,0,0
+155,Yeo7: default,100,48,7Networks_RH_Default_Temp,temporal,100,0,0
+155,Yeo17: default B,50,108,17Networks_RH_DefaultB_AntTemp,anterior temporal,100,0,0
+156,Yeo7: dorsal attention,93.167701863354,29,7Networks_RH_DorsAttn_Post,posterior,100,0,0
+156,Yeo17: dorsal attention A,96.7391304347826,68,17Networks_RH_DorsAttnA_TempOcc,temporal occipital,100,0,0
+157,Yeo7: default,84.115523465704,24,7Networks_LH_Default_PFC,prefrontal cortex,100,0,0
+157,Yeo17: default B,61.304347826087,51,17Networks_LH_DefaultB_PFCd,dorsal prefrontal cortex,100,0,0
+158,Yeo7: default,60.5504587155963,49,7Networks_RH_Default_PFCv,ventral prefrontal cortex,100,0,0
+158,Yeo17: default B,68.1818181818182,110,17Networks_RH_DefaultB_PFCv,ventral prefrontal cortex,100,0,0
+159,Yeo7: salience / ventral attention,100,37,7Networks_RH_SalVentAttn_Med,medial,100,0,0
+159,Yeo17: salience / ventral attention A,100,79,17Networks_RH_SalVentAttnA_ParMed,parietal medial,100,0,0
+160,Yeo7: control,89.7435897435898,43,7Networks_RH_Cont_PFCl,lateral prefrontal cortex,100,0,0
+160,Yeo17: control B,93.0501930501931,98,17Networks_RH_ContB_PFClv,lateral ventral prefrontal cortex,100,0,0
+161,Yeo7: somatomotor,51.7587939698493,28,7Networks_RH_SomMot,somatomotor,50.4854,0,0
+161,Yeo17: somatomotor A,57.5581395348837,6,17Networks_LH_SomMotA,somatomotor A,51.5152,0,0
+162,Yeo7: control,91.5824915824916,16,7Networks_LH_Cont_PFCl,lateral prefrontal cortex,100,0,0
+162,Yeo17: control A,80.7692307692308,35,17Networks_LH_ContA_PFClv,lateral ventral prefrontal cortex,100,0,0
+163,Yeo7: default,98.5365853658537,50,7Networks_RH_Default_PFCdPFCm,dorsal prefrontal cortex medial prefrontal cortex,64.3564,0,0
+163,Yeo17: default B,95.5056179775281,109,17Networks_RH_DefaultB_PFCd,dorsal prefrontal cortex,57.6471,0,0
+164,Yeo7: visual,73.0245231607629,1,7Networks_LH_Vis,visual,99.6269,0,0
+164,Yeo17: peripheral visual,52.7638190954774,5,17Networks_LH_VisPeri_ExStrSup,extra-striate superior,100,0,0
+165,Yeo7: default,98.6206896551724,50,7Networks_RH_Default_PFCdPFCm,dorsal prefrontal cortex medial prefrontal cortex,99.6503,0,0
+165,Yeo17: default B,95.906432748538,109,17Networks_RH_DefaultB_PFCd,dorsal prefrontal cortex,99.3902,0,0
+166,Yeo7: control,82.6589595375723,19,7Networks_LH_Cont_pCun,precuneus,52.4476,0,0
+166,Yeo17: control C,95.1367781155015,100,17Networks_RH_ContC_pCun,precuneus,50.4792,0,0
+167,Yeo7: default,100,24,7Networks_LH_Default_PFC,prefrontal cortex,100,0,0
+167,Yeo17: default B,71.4859437751004,51,17Networks_LH_DefaultB_PFCd,dorsal prefrontal cortex,100,0,0
+168,Yeo7: default,100,50,7Networks_RH_Default_PFCdPFCm,dorsal prefrontal cortex medial prefrontal cortex,89.8305,0,0
+168,Yeo17: default B,84.2105263157895,109,17Networks_RH_DefaultB_PFCd,dorsal prefrontal cortex,87.5,0,0
+169,Yeo7: default,50.1901140684411,50,7Networks_RH_Default_PFCdPFCm,dorsal prefrontal cortex medial prefrontal cortex,98.4848,0,0
+169,Yeo17: salience / ventral attention B,74.8407643312102,83,17Networks_RH_SalVentAttnB_PFCl,lateral prefrontal cortex,100,0,0
+170,Yeo7: visual,98.9010989010989,27,7Networks_RH_Vis,visual,100,0,0
+170,Yeo17: central visual,97.7358490566038,59,17Networks_RH_VisCent_ExStr,extrastriate cortex,100,0,0
+171,Yeo7: limbic,77.0491803278689,12,7Networks_LH_Limbic_TempPole,temporal pole,100,0,0
+171,Yeo17: limbic A,57.7380952380952,29,17Networks_LH_LimbicA_TempPole,temporal pole,100,0,0
+172,Yeo7: default,100,22,7Networks_LH_Default_Par,parietal,100,0,0
+172,Yeo17: default B,70.5882352941177,50,17Networks_LH_DefaultB_IPL,inferior parietal lobule,100,0,0
+173,Yeo7: visual,78.1111111111111,27,7Networks_RH_Vis,visual,66.5718,0,0
+173,Yeo17: dorsal attention A,61.4227086183311,69,17Networks_RH_DorsAttnA_ParOcc,parietal occipital,74.6102,0,0
+174,Yeo7: control,96.2085308056872,16,7Networks_LH_Cont_PFCl,lateral prefrontal cortex,100,0,0
+174,Yeo17: control B,87.6984126984127,41,17Networks_LH_ContB_PFClv,lateral ventral prefrontal cortex,100,0,0
+175,Yeo7: somatomotor,82.4691358024691,2,7Networks_LH_SomMot,somatomotor,98.503,0,0
+175,Yeo17: somatomotor B,62.5368731563422,10,17Networks_LH_SomMotB_Aud,auditory,59.9057,0,0
+176,Yeo7: visual,58.6466165413534,27,7Networks_RH_Vis,visual,100,0,0
+176,Yeo17: control C,66.3755458515284,100,17Networks_RH_ContC_pCun,precuneus,100,0,0
+177,Yeo7: somatomotor,96.0952380952381,2,7Networks_LH_SomMot,somatomotor,72.3489,0,0
+177,Yeo17: somatomotor A,93.7858508604207,6,17Networks_LH_SomMotA,somatomotor A,72.3751,0,0
+178,Yeo7: control,71.8592964824121,16,7Networks_LH_Cont_PFCl,lateral prefrontal cortex,100,0,0
+178,Yeo17: control B,46.7647058823529,40,17Networks_LH_ContB_PFCl,lateral prefrontal cortex,100,0,0
+179,Yeo7: default,90.7268170426065,48,7Networks_RH_Default_Temp,temporal,100,0,0
+179,Yeo17: default A,40.2597402597403,102,17Networks_RH_DefaultA_Temp,temporal,100,0,0
+180,Yeo7: salience / ventral attention,55.1724137931034,10,7Networks_LH_SalVentAttn_Med,medial,60.9375,0,0
+180,Yeo17: salience / ventral attention A,83.9160839160839,80,17Networks_RH_SalVentAttnA_FrMed,frontal medial,50.8333,0,0
+181,Yeo7: default,67.479674796748,24,7Networks_LH_Default_PFC,prefrontal cortex,100,0,0
+181,Yeo17: default B,67,53,17Networks_LH_DefaultB_PFCv,ventral prefrontal cortex,54.4776,0,0
+182,Yeo7: control,78.4615384615385,43,7Networks_RH_Cont_PFCl,lateral prefrontal cortex,100,0,0
+182,Yeo17: salience / ventral attention B,99.3197278911565,83,17Networks_RH_SalVentAttnB_PFCl,lateral prefrontal cortex,100,0,0
+183,Yeo7: control,100,43,7Networks_RH_Cont_PFCl,lateral prefrontal cortex,100,0,0
+183,Yeo17: control A,34.3347639484979,93,17Networks_RH_ContA_PFCl,lateral prefrontal cortex,100,0,0
+184,Yeo7: control,71.0706150341686,43,7Networks_RH_Cont_PFCl,lateral prefrontal cortex,100,0,0
+184,Yeo17: control A,51.7543859649123,93,17Networks_RH_ContA_PFCl,lateral prefrontal cortex,100,0,0
+185,Yeo7: limbic,100,38,7Networks_RH_Limbic_OFC,orbital frontal cortex,100,0,0
+185,Yeo17: limbic B,100,89,17Networks_RH_LimbicB_OFC,orbital frontal cortex,100,0,0
+186,Yeo7: visual,100,27,7Networks_RH_Vis,visual,100,0,0
+186,Yeo17: peripheral visual,93.5897435897436,60,17Networks_RH_VisPeri_StriCal,striate calcarine,99.3151,0,0
+187,Yeo7: control,100,43,7Networks_RH_Cont_PFCl,lateral prefrontal cortex,100,0,0
+187,Yeo17: control B,100,98,17Networks_RH_ContB_PFClv,lateral ventral prefrontal cortex,100,0,0
+188,AAL3: Cerebellum_8_L,64.5021645021645,-,-,-,-,0,-
+189,Yeo7: somatomotor,100,2,7Networks_LH_SomMot,somatomotor,100,0,0
+190,Yeo7: dorsal attention,84.5771144278607,30,7Networks_RH_DorsAttn_FEF,frontal eye fields,100,0,0
+190,Yeo17: dorsal attention B,95.1456310679612,73,17Networks_RH_DorsAttnB_FEF,frontal eye fields,100,0,0
+191,Yeo7: control,62.5,16,7Networks_LH_Cont_PFCl,lateral prefrontal cortex,93.3333,0,0
+191,Yeo17: control B,93.7321937321937,41,17Networks_LH_ContB_PFClv,lateral ventral prefrontal cortex,99.3921,0,0
+192,Yeo7: default,96.7567567567568,24,7Networks_LH_Default_PFC,prefrontal cortex,100,0,0
+192,Yeo17: default B,96.3414634146341,51,17Networks_LH_DefaultB_PFCd,dorsal prefrontal cortex,100,0,0
+193,Yeo7: default,100,22,7Networks_LH_Default_Par,parietal,100,0,0
+194,Yeo7: default,53.125,50,7Networks_RH_Default_PFCdPFCm,dorsal prefrontal cortex medial prefrontal cortex,100,0,0
+194,Yeo17: control B,53.8461538461538,97,17Networks_RH_ContB_PFCld,lateral dorsal prefrontal cortex,100,0,0
+195,Yeo7: limbic,88.695652173913,38,7Networks_RH_Limbic_OFC,orbital frontal cortex,100,0,0
+195,Yeo17: limbic B,89.1666666666667,89,17Networks_RH_LimbicB_OFC,orbital frontal cortex,100,0,0
+196,Yeo7: default,57.7114427860697,23,7Networks_LH_Default_Temp,temporal,100,0,0
+196,Yeo17: default B,63.6363636363636,49,17Networks_LH_DefaultB_Temp,temporal,100,0,0
+197,Yeo7: somatomotor,55.9322033898305,28,7Networks_RH_SomMot,somatomotor,100,0,0
+197,Yeo17: temporal parietal,95.5357142857143,114,17Networks_RH_TempPar,temporal parietal,100,0,0
+198,Yeo7: control,77.972027972028,16,7Networks_LH_Cont_PFCl,lateral prefrontal cortex,100,0,0
+198,Yeo17: salience / ventral attention B,62.9179331306991,25,17Networks_LH_SalVentAttnB_PFCl,lateral prefrontal cortex,100,0,0
+199,Yeo7: visual,100,1,7Networks_LH_Vis,visual,100,0,0
+199,Yeo17: central visual,99.546485260771,2,17Networks_LH_VisCent_ExStr,extrastriate cortex,55.5809,0,0
+200,Yeo7: visual,100,27,7Networks_RH_Vis,visual,100,0,0
+200,Yeo17: peripheral visual,100,60,17Networks_RH_VisPeri_StriCal,striate calcarine,100,0,0
+201,Yeo7: limbic,100,38,7Networks_RH_Limbic_OFC,orbital frontal cortex,100,0,0
+201,Yeo17: limbic B,100,89,17Networks_RH_LimbicB_OFC,orbital frontal cortex,100,0,0
+202,Yeo7: default,100,51,7Networks_RH_Default_pCunPCC,precuneus posterior cingulate cortex,100,0,0
+202,Yeo17: default C,55.5555555555556,112,17Networks_RH_DefaultC_Rsp,retrosplenial,100,0,0
+203,Yeo7: default,82.3529411764706,50,7Networks_RH_Default_PFCdPFCm,dorsal prefrontal cortex medial prefrontal cortex,77.381,0,0
+203,Yeo17: default A,55.1724137931034,106,17Networks_RH_DefaultA_PFCm,medial prefrontal cortex,66.6667,0,0
+204,Yeo7: dorsal attention,89.0625,4,7Networks_LH_DorsAttn_FEF,frontal eye fields,100,0,0
+204,Yeo17: dorsal attention B,94.9275362318841,16,17Networks_LH_DorsAttnB_FEF,frontal eye fields,100,0,0
+205,Yeo7: dorsal attention,46.7741935483871,3,7Networks_LH_DorsAttn_Post,posterior,100,0,0
+205,Yeo17: dorsal attention A,52.2302158273381,13,17Networks_LH_DorsAttnA_SPL,superior parietal lobule,99.449,0,0
+206,Yeo7: limbic,100,12,7Networks_LH_Limbic_TempPole,temporal pole,100,0,0
+206,Yeo17: limbic A,100,29,17Networks_LH_LimbicA_TempPole,temporal pole,100,0,0
+207,Yeo7: default,99.2895204262878,24,7Networks_LH_Default_PFC,prefrontal cortex,57.7818,0,0
+207,Yeo17: default B,99.0723562152133,51,17Networks_LH_DefaultB_PFCd,dorsal prefrontal cortex,59.3633,0,0
+208,Yeo7: control,85.207100591716,43,7Networks_RH_Cont_PFCl,lateral prefrontal cortex,100,0,0
+208,Yeo17: control A,60.2739726027397,93,17Networks_RH_ContA_PFCl,lateral prefrontal cortex,100,0,0
+209,AAL3: Cerebellum_Crus1_R,37.1392722710163,-,-,-,-,0,-
+210,Yeo7: default,98.8826815642458,49,7Networks_RH_Default_PFCv,ventral prefrontal cortex,100,0,0
+210,Yeo17: default B,100,110,17Networks_RH_DefaultB_PFCv,ventral prefrontal cortex,100,0,0
+211,Yeo7: control,61.8181818181818,43,7Networks_RH_Cont_PFCl,lateral prefrontal cortex,100,0,0
+211,Yeo17: control B,95.0819672131148,98,17Networks_RH_ContB_PFClv,lateral ventral prefrontal cortex,100,0,0
+212,Yeo7: dorsal attention,100,3,7Networks_LH_DorsAttn_Post,posterior,100,0,0
+212,Yeo17: dorsal attention B,100,15,17Networks_LH_DorsAttnB_PostC,post central,100,0,0
+213,Yeo7: control,74.7603833865815,43,7Networks_RH_Cont_PFCl,lateral prefrontal cortex,100,0,0
+213,Yeo17: control B,48.559670781893,97,17Networks_RH_ContB_PFCld,lateral dorsal prefrontal cortex,100,0,0
+214,Yeo7: somatomotor,88.6621315192744,28,7Networks_RH_SomMot,somatomotor,100,0,0
+214,Yeo17: somatomotor B,82.3960880195599,67,17Networks_RH_SomMotB_Aud,auditory,54.5994,0,0
+215,AAL3: Cerebellum_Crus1_R,37.8571428571429,-,-,-,-,0,-
+216,Yeo7: salience / ventral attention,78.6407766990291,37,7Networks_RH_SalVentAttn_Med,medial,100,0,0
+216,Yeo17: salience / ventral attention A,67.5675675675676,80,17Networks_RH_SalVentAttnA_FrMed,frontal medial,100,0,0
+217,Yeo7: salience / ventral attention,89.261744966443,37,7Networks_RH_SalVentAttn_Med,medial,69.9248,0,0
+217,Yeo17: salience / ventral attention A,87.1794871794872,80,17Networks_RH_SalVentAttnA_FrMed,frontal medial,67.6471,0,0
+218,Yeo7: dorsal attention,100,29,7Networks_RH_DorsAttn_Post,posterior,100,0,0
+218,Yeo17: dorsal attention B,100,72,17Networks_RH_DorsAttnB_PostC,post central,100,0,0
+219,Yeo7: visual,100,27,7Networks_RH_Vis,visual,88.3824,0,0
+219,Yeo17: central visual,100,59,17Networks_RH_VisCent_ExStr,extrastriate cortex,81.6434,0,0
+220,Yeo7: visual,100,27,7Networks_RH_Vis,visual,50.0623,0,0
+220,Yeo17: peripheral visual,77.3835920177384,5,17Networks_LH_VisPeri_ExStrSup,extra-striate superior,49.8567,0,0
+221,Yeo7: default,49.0196078431373,24,7Networks_LH_Default_PFC,prefrontal cortex,100,0,0
+221,Yeo17: default B,62.5292740046838,53,17Networks_LH_DefaultB_PFCv,ventral prefrontal cortex,100,0,0
+222,AAL3: Cerebellum_8_R,41.9618528610354,-,-,-,-,0,-
+223,Yeo7: default,100,23,7Networks_LH_Default_Temp,temporal,100,0,0
+223,Yeo17: default B,89.2361111111111,49,17Networks_LH_DefaultB_Temp,temporal,100,0,0
+224,Yeo7: visual,100,1,7Networks_LH_Vis,visual,100,0,0
+224,Yeo17: peripheral visual,100,3,17Networks_LH_VisPeri_StriCal,striate calcarine,100,0,0
+225,Yeo7: default,100,23,7Networks_LH_Default_Temp,temporal,100,0,0
+225,Yeo17: default B,91.4454277286136,49,17Networks_LH_DefaultB_Temp,temporal,100,0,0
+226,Yeo7: salience / ventral attention,46.4135021097046,34,7Networks_RH_SalVentAttn_FrOperIns,frontal operculum insula,100,0,0
+226,Yeo17: control A,39.2592592592593,93,17Networks_RH_ContA_PFCl,lateral prefrontal cortex,100,0,0
+227,Yeo7: visual,100,27,7Networks_RH_Vis,visual,97.264,0,0
+227,Yeo17: central visual,86.2704918032787,59,17Networks_RH_VisCent_ExStr,extrastriate cortex,93.3492,0,0
+228,Yeo7: salience / ventral attention,98.2608695652174,37,7Networks_RH_SalVentAttn_Med,medial,100,0,0
+228,Yeo17: salience / ventral attention A,99.0990990990991,79,17Networks_RH_SalVentAttnA_ParMed,parietal medial,100,0,0
+229,Yeo7: dorsal attention,100,29,7Networks_RH_DorsAttn_Post,posterior,100,0,0
+229,Yeo17: dorsal attention B,100,72,17Networks_RH_DorsAttnB_PostC,post central,100,0,0
+230,Yeo7: limbic,100,11,7Networks_LH_Limbic_OFC,orbital frontal cortex,96.8085,0,0
+230,Yeo17: limbic B,100,30,17Networks_LH_LimbicB_OFC,orbital frontal cortex,97.6744,0,0
+231,Yeo7: limbic,94.6428571428571,11,7Networks_LH_Limbic_OFC,orbital frontal cortex,100,0,0
+231,Yeo17: limbic B,100,30,17Networks_LH_LimbicB_OFC,orbital frontal cortex,100,0,0
+232,Yeo7: dorsal attention,34.4311377245509,5,7Networks_LH_DorsAttn_PrCv,precentral ventral,94.7826,0,0
+232,Yeo17: control A,35.4330708661417,34,17Networks_LH_ContA_PFCl,lateral prefrontal cortex,100,0,0
+233,Yeo7: control,89.7009966777409,16,7Networks_LH_Cont_PFCl,lateral prefrontal cortex,100,0,0
+233,Yeo17: control A,60.1731601731602,34,17Networks_LH_ContA_PFCl,lateral prefrontal cortex,100,0,0
+234,Yeo7: control,97.5155279503106,43,7Networks_RH_Cont_PFCl,lateral prefrontal cortex,100,0,0
+234,Yeo17: control B,79.3611793611794,98,17Networks_RH_ContB_PFClv,lateral ventral prefrontal cortex,100,0,0
+235,Yeo7: dorsal attention,87.6582278481013,4,7Networks_LH_DorsAttn_FEF,frontal eye fields,100,0,0
+235,Yeo17: dorsal attention B,94.2238267148014,16,17Networks_LH_DorsAttnB_FEF,frontal eye fields,100,0,0
+236,AAL3: Cerebellum_Crus2_R,38.9513108614232,-,-,-,-,0,-
+237,Yeo7: salience / ventral attention,41.0958904109589,8,7Networks_LH_SalVentAttn_FrOperIns,frontal operculum insula,100,0,0
+237,Yeo17: somatomotor B,54,10,17Networks_LH_SomMotB_Aud,auditory,100,0,0
+238,Yeo7: control,50.5910165484634,16,7Networks_LH_Cont_PFCl,lateral prefrontal cortex,100,0,0
+238,Yeo17: control B,68.0981595092024,40,17Networks_LH_ContB_PFCl,lateral prefrontal cortex,100,0,0
+239,Yeo7: visual,100,27,7Networks_RH_Vis,visual,56.3401,0,0
+239,Yeo17: peripheral visual,100,62,17Networks_RH_VisPeri_ExStrSup,extra-striate superior,53.0806,0,0
+240,Yeo7: default,95.9349593495935,24,7Networks_LH_Default_PFC,prefrontal cortex,83.0508,0,0
+240,Yeo17: default A,57.3487031700288,48,17Networks_LH_DefaultA_PFCm,medial prefrontal cortex,76.3819,0,0
+241,Yeo7: dorsal attention,67.8260869565217,31,7Networks_RH_DorsAttn_PrCv,precentral ventral,100,0,0
+241,Yeo17: control A,72.809667673716,93,17Networks_RH_ContA_PFCl,lateral prefrontal cortex,100,0,0
+242,Yeo7: visual,100,27,7Networks_RH_Vis,visual,100,0,0
+242,Yeo17: central visual,100,59,17Networks_RH_VisCent_ExStr,extrastriate cortex,100,0,0
+243,Yeo7: somatomotor,94.7683109118087,2,7Networks_LH_SomMot,somatomotor,88.0126,0,0
+243,Yeo17: somatomotor B,95.2961672473868,7,17Networks_LH_SomMotB_Cent,central,41.3163,0,0
+244,Yeo7: limbic,91.9811320754717,39,7Networks_RH_Limbic_TempPole,temporal pole,100,0,0
+244,Yeo17: limbic A,85.4368932038835,88,17Networks_RH_LimbicA_TempPole,temporal pole,100,0,0
+245,Yeo7: control,69.1699604743083,43,7Networks_RH_Cont_PFCl,lateral prefrontal cortex,100,0,0
+245,Yeo17: salience / ventral attention B,95.6923076923077,83,17Networks_RH_SalVentAttnB_PFCl,lateral prefrontal cortex,100,0,0
+246,Yeo7: default,100,50,7Networks_RH_Default_PFCdPFCm,dorsal prefrontal cortex medial prefrontal cortex,100,0,0
+246,Yeo17: default A,53.5,106,17Networks_RH_DefaultA_PFCm,medial prefrontal cortex,100,0,0
+247,Yeo7: somatomotor,57.2307692307692,28,7Networks_RH_SomMot,somatomotor,100,0,0
+247,Yeo17: somatomotor B,54.8507462686567,67,17Networks_RH_SomMotB_Aud,auditory,66.6667,0,0
+248,Yeo7: control,87.2909698996656,43,7Networks_RH_Cont_PFCl,lateral prefrontal cortex,100,0,0
+248,Yeo17: control B,88.0681818181818,98,17Networks_RH_ContB_PFClv,lateral ventral prefrontal cortex,100,0,0
+249,Yeo7: default,100,24,7Networks_LH_Default_PFC,prefrontal cortex,100,0,0
+249,Yeo17: default B,68.3962264150943,51,17Networks_LH_DefaultB_PFCd,dorsal prefrontal cortex,100,0,0
+250,Yeo7: visual,100,27,7Networks_RH_Vis,visual,100,0,0
+250,Yeo17: central visual,100,59,17Networks_RH_VisCent_ExStr,extrastriate cortex,100,0,0
+251,Yeo7: control,60.2150537634409,43,7Networks_RH_Cont_PFCl,lateral prefrontal cortex,100,0,0
+251,Yeo17: control B,67.1428571428571,97,17Networks_RH_ContB_PFCld,lateral dorsal prefrontal cortex,100,0,0
+252,Yeo7: default,51.5037593984962,49,7Networks_RH_Default_PFCv,ventral prefrontal cortex,100,0,0
+252,Yeo17: default B,54.4247787610619,110,17Networks_RH_DefaultB_PFCv,ventral prefrontal cortex,100,0,0
+253,Yeo7: default,97.4424552429668,23,7Networks_LH_Default_Temp,temporal,100,0,0
+253,Yeo17: default B,59.3220338983051,49,17Networks_LH_DefaultB_Temp,temporal,100,0,0
+254,Yeo7: control,43.9862542955326,43,7Networks_RH_Cont_PFCl,lateral prefrontal cortex,100,0,0
+254,Yeo17: dorsal attention B,39.8692810457516,73,17Networks_RH_DorsAttnB_FEF,frontal eye fields,100,0,0
+255,Yeo7: default,88,50,7Networks_RH_Default_PFCdPFCm,dorsal prefrontal cortex medial prefrontal cortex,100,0,0
+255,Yeo17: control B,47.6683937823834,98,17Networks_RH_ContB_PFClv,lateral ventral prefrontal cortex,100,0,0
+256,Yeo7: visual,92.6421404682274,27,7Networks_RH_Vis,visual,100,0,0
+256,Yeo17: peripheral visual,77.0491803278689,62,17Networks_RH_VisPeri_ExStrSup,extra-striate superior,100,0,0
+257,Yeo7: somatomotor,100,2,7Networks_LH_SomMot,somatomotor,100,0,0
+257,Yeo17: control A,86.6666666666667,34,17Networks_LH_ContA_PFCl,lateral prefrontal cortex,100,0,0
+258,Yeo7: control,99.6124031007752,43,7Networks_RH_Cont_PFCl,lateral prefrontal cortex,100,0,0
+258,Yeo17: control A,85.2691218130312,93,17Networks_RH_ContA_PFCl,lateral prefrontal cortex,100,0,0
+259,Yeo7: control,89.5522388059701,43,7Networks_RH_Cont_PFCl,lateral prefrontal cortex,100,0,0
+259,Yeo17: control B,99.4535519125683,98,17Networks_RH_ContB_PFClv,lateral ventral prefrontal cortex,100,0,0
+260,Yeo7: control,59.8853868194842,43,7Networks_RH_Cont_PFCl,lateral prefrontal cortex,100,0,0
+260,Yeo17: dorsal attention B,46.2555066079295,73,17Networks_RH_DorsAttnB_FEF,frontal eye fields,100,0,0
+261,Yeo7: default,51.984126984127,25,7Networks_LH_Default_pCunPCC,precuneus posterior cingulate cortex,87.0229,0,0
+261,Yeo17: control C,77.5075987841945,43,17Networks_LH_ContC_pCun,precuneus,54.902,0,0
+262,Yeo7: control,100,43,7Networks_RH_Cont_PFCl,lateral prefrontal cortex,100,0,0
+262,Yeo17: control B,98.8262910798122,97,17Networks_RH_ContB_PFCld,lateral dorsal prefrontal cortex,100,0,0
+263,Yeo7: default,76.5384615384615,24,7Networks_LH_Default_PFC,prefrontal cortex,100,0,0
+263,Yeo17: control B,31.6666666666667,39,17Networks_LH_ContB_PFCd,dorsal prefrontal cortex,94.7368,0,0
+264,Yeo7: salience / ventral attention,74.025974025974,34,7Networks_RH_SalVentAttn_FrOperIns,frontal operculum insula,97.3684,0,0
+264,Yeo17: salience / ventral attention B,84.472049689441,85,17Networks_RH_SalVentAttnB_Ins,insula,100,0,0
+265,Yeo7: default,100,50,7Networks_RH_Default_PFCdPFCm,dorsal prefrontal cortex medial prefrontal cortex,100,0,0
+265,Yeo17: default B,56.5573770491803,109,17Networks_RH_DefaultB_PFCd,dorsal prefrontal cortex,100,0,0
+266,Yeo7: default,98.7654320987654,50,7Networks_RH_Default_PFCdPFCm,dorsal prefrontal cortex medial prefrontal cortex,70.625,0,0
+266,Yeo17: default B,93.7007874015748,109,17Networks_RH_DefaultB_PFCd,dorsal prefrontal cortex,60.5042,0,0
+267,Yeo7: visual,100,27,7Networks_RH_Vis,visual,53.5135,0,0
+267,Yeo17: peripheral visual,97.7198697068404,3,17Networks_LH_VisPeri_StriCal,striate calcarine,35.6667,0,0
+268,Yeo7: default,53.5483870967742,24,7Networks_LH_Default_PFC,prefrontal cortex,100,0,0
+268,Yeo17: salience / ventral attention B,80.7058823529412,25,17Networks_LH_SalVentAttnB_PFCl,lateral prefrontal cortex,100,0,0
+269,Yeo7: default,100,24,7Networks_LH_Default_PFC,prefrontal cortex,52.7828,0,0
+269,Yeo17: default B,99.3087557603687,51,17Networks_LH_DefaultB_PFCd,dorsal prefrontal cortex,60.5568,0,0
+270,Yeo7: somatomotor,54.4444444444444,2,7Networks_LH_SomMot,somatomotor,67.3469,0,0
+270,Yeo17: control C,49.1525423728814,100,17Networks_RH_ContC_pCun,precuneus,70.6897,0,0
+271,Yeo7: salience / ventral attention,73.5087719298246,6,7Networks_LH_SalVentAttn_ParOper,parietal operculum,100,0,0
+271,Yeo17: salience / ventral attention A,57.488986784141,18,17Networks_LH_SalVentAttnA_ParOper,parietal operculum,100,0,0
+272,Yeo7: somatomotor,100,2,7Networks_LH_SomMot,somatomotor,57.21,0,0
+272,Yeo17: somatomotor A,100,6,17Networks_LH_SomMotA,somatomotor A,57.1429,0,0
+273,Yeo7: visual,53.5269709543568,1,7Networks_LH_Vis,visual,99.2248,0,0
+273,Yeo17: control C,53.3101045296167,43,17Networks_LH_ContC_pCun,precuneus,98.0392,0,0
+274,AAL3: Cerebellum_8_L,76.2135922330097,-,-,-,-,0,-
+275,AAL3: Cerebellum_Crus2_L,39.4611727416799,-,-,-,-,0,-
+276,Yeo7: somatomotor,87.9069767441861,28,7Networks_RH_SomMot,somatomotor,54.1799,0,0
+276,Yeo17: somatomotor B,85.0597609561753,67,17Networks_RH_SomMotB_Aud,auditory,45.6674,0,0
+277,Yeo7: dorsal attention,98.5815602836879,3,7Networks_LH_DorsAttn_Post,posterior,100,0,0
+277,Yeo17: dorsal attention A,83.5051546391753,13,17Networks_LH_DorsAttnA_SPL,superior parietal lobule,93.8272,0,0
+278,Yeo7: visual,100,27,7Networks_RH_Vis,visual,99.8549,0,0
+278,Yeo17: central visual,100,59,17Networks_RH_VisCent_ExStr,extrastriate cortex,83.1144,0,0
+279,Yeo7: default,98.0676328502416,24,7Networks_LH_Default_PFC,prefrontal cortex,100,0,0
+279,Yeo17: default B,94.8598130841121,53,17Networks_LH_DefaultB_PFCv,ventral prefrontal cortex,100,0,0
+280,AAL3: Cerebellum_8_R,91.3502109704641,-,-,-,-,0,-
+281,Yeo7: visual,100,1,7Networks_LH_Vis,visual,87.909,0,0
+281,Yeo17: central visual,100,2,17Networks_LH_VisCent_ExStr,extrastriate cortex,72.1393,0,0
+282,Yeo7: control,81.7829457364341,43,7Networks_RH_Cont_PFCl,lateral prefrontal cortex,100,0,0
+282,Yeo17: control B,90.2621722846442,98,17Networks_RH_ContB_PFClv,lateral ventral prefrontal cortex,100,0,0
+283,Yeo7: dorsal attention,100,29,7Networks_RH_DorsAttn_Post,posterior,100,0,0
+283,Yeo17: dorsal attention A,71.4285714285714,70,17Networks_RH_DorsAttnA_SPL,superior parietal lobule,100,0,0
+284,Yeo7: visual,91.2416851441242,27,7Networks_RH_Vis,visual,84.2041,0,0
+284,Yeo17: central visual,83.9097744360902,59,17Networks_RH_VisCent_ExStr,extrastriate cortex,81.7204,0,0
+285,Yeo7: default,60,50,7Networks_RH_Default_PFCdPFCm,dorsal prefrontal cortex medial prefrontal cortex,100,0,0
+285,Yeo17: default A,58.8732394366197,104,17Networks_RH_DefaultA_PFCd,dorsal prefrontal cortex,100,0,0
+286,Yeo7: default,53.8194444444444,24,7Networks_LH_Default_PFC,prefrontal cortex,100,0,0
+286,Yeo17: control B,91.9220055710306,41,17Networks_LH_ContB_PFClv,lateral ventral prefrontal cortex,100,0,0
+287,Yeo7: default,100,48,7Networks_RH_Default_Temp,temporal,100,0,0
+287,Yeo17: default A,77.4725274725275,102,17Networks_RH_DefaultA_Temp,temporal,100,0,0
+288,Yeo7: somatomotor,100,28,7Networks_RH_SomMot,somatomotor,100,0,0
+288,Yeo17: somatomotor A,100,63,17Networks_RH_SomMotA,somatomotor A,100,0,0
+289,Yeo7: visual,100,1,7Networks_LH_Vis,visual,100,0,0
+289,Yeo17: peripheral visual,100,3,17Networks_LH_VisPeri_StriCal,striate calcarine,100,0,0
+290,AAL3: Cerebellum_8_L,72.6053639846743,-,-,-,-,0,-
+291,Yeo7: dorsal attention,53.448275862069,31,7Networks_RH_DorsAttn_PrCv,precentral ventral,100,0,0
+291,Yeo17: control A,55.1020408163265,93,17Networks_RH_ContA_PFCl,lateral prefrontal cortex,100,0,0
+292,Yeo7: somatomotor,57.1428571428571,28,7Networks_RH_SomMot,somatomotor,100,0,0
+292,Yeo17: dorsal attention B,60,73,17Networks_RH_DorsAttnB_FEF,frontal eye fields,100,0,0
+293,Yeo7: control,87.5,46,7Networks_RH_Cont_PFCmp,medial posterior prefrontal cortex,91.0714,0,0
+293,Yeo17: control B,80.5194805194805,99,17Networks_RH_ContB_PFCmp,medial posterior prefrontal cortex,85.4839,0,0
+294,Yeo7: control,79.9270072992701,16,7Networks_LH_Cont_PFCl,lateral prefrontal cortex,100,0,0
+294,Yeo17: control A,57.5250836120401,35,17Networks_LH_ContA_PFClv,lateral ventral prefrontal cortex,76.7442,0,0
+295,Yeo7: dorsal attention,90,3,7Networks_LH_DorsAttn_Post,posterior,100,0,0
+295,Yeo17: control A,83.3333333333333,32,17Networks_LH_ContA_IPS,intraparietal sulcus,100,0,0
+296,Yeo7: default,64.1618497109827,24,7Networks_LH_Default_PFC,prefrontal cortex,97.2973,0,0
+296,Yeo17: default B,78.2312925170068,53,17Networks_LH_DefaultB_PFCv,ventral prefrontal cortex,91.3043,0,0
+297,Yeo7: visual,100,1,7Networks_LH_Vis,visual,50.664,0,0
+297,Yeo17: central visual,90.6060606060606,2,17Networks_LH_VisCent_ExStr,extrastriate cortex,54.4314,0,0
+298,Yeo7: dorsal attention,49.9395405078597,3,7Networks_LH_DorsAttn_Post,posterior,82.8087,0,0
+298,Yeo17: dorsal attention B,51.528384279476,15,17Networks_LH_DorsAttnB_PostC,post central,89.548,0,0
+299,Yeo7: somatomotor,98.75,2,7Networks_LH_SomMot,somatomotor,55.1899,0,0
+299,Yeo17: somatomotor A,99.7474747474748,6,17Networks_LH_SomMotA,somatomotor A,55.1899,0,0
+300,Yeo7: control,91.3232104121475,16,7Networks_LH_Cont_PFCl,lateral prefrontal cortex,100,0,0
+300,Yeo17: control A,66.4473684210526,34,17Networks_LH_ContA_PFCl,lateral prefrontal cortex,56.9307,0,0
+301,Yeo7: default,93.2203389830508,24,7Networks_LH_Default_PFC,prefrontal cortex,100,0,0
+301,Yeo17: default A,100,48,17Networks_LH_DefaultA_PFCm,medial prefrontal cortex,100,0,0
+302,Yeo7: limbic,100,38,7Networks_RH_Limbic_OFC,orbital frontal cortex,100,0,0
+302,Yeo17: limbic B,100,89,17Networks_RH_LimbicB_OFC,orbital frontal cortex,100,0,0
+303,Yeo7: default,71.5384615384615,50,7Networks_RH_Default_PFCdPFCm,dorsal prefrontal cortex medial prefrontal cortex,76.3441,0,0
+303,Yeo17: control B,66.0714285714286,99,17Networks_RH_ContB_PFCmp,medial posterior prefrontal cortex,100,0,0
+304,Yeo7: control,100,43,7Networks_RH_Cont_PFCl,lateral prefrontal cortex,99.4366,0,0
+304,Yeo17: control B,73.5294117647059,98,17Networks_RH_ContB_PFClv,lateral ventral prefrontal cortex,100,0,0
+305,Yeo7: dorsal attention,64.7058823529412,29,7Networks_RH_DorsAttn_Post,posterior,100,0,0
+305,Yeo17: default A,80,105,17Networks_RH_DefaultA_pCunPCC,precuneus posterior cingulate cortex,100,0,0
+306,Yeo7: control,100,16,7Networks_LH_Cont_PFCl,lateral prefrontal cortex,100,0,0
+306,Yeo17: control A,50,35,17Networks_LH_ContA_PFClv,lateral ventral prefrontal cortex,100,0,0
+307,Yeo7: control,98.1288981288981,43,7Networks_RH_Cont_PFCl,lateral prefrontal cortex,100,0,0
+307,Yeo17: control A,93.7685459940653,93,17Networks_RH_ContA_PFCl,lateral prefrontal cortex,100,0,0
+308,Yeo7: default,60.7476635514019,24,7Networks_LH_Default_PFC,prefrontal cortex,100,0,0
+308,Yeo17: salience / ventral attention B,35,25,17Networks_LH_SalVentAttnB_PFCl,lateral prefrontal cortex,100,0,0
+309,Yeo7: default,96.4285714285714,48,7Networks_RH_Default_Temp,temporal,100,0,0
+309,Yeo17: default B,92.7536231884058,108,17Networks_RH_DefaultB_AntTemp,anterior temporal,100,0,0
+310,Yeo7: visual,100,1,7Networks_LH_Vis,visual,58.2129,0,0
+310,Yeo17: peripheral visual,99.0338164251208,62,17Networks_RH_VisPeri_ExStrSup,extra-striate superior,35.122,0,0
+311,Yeo7: default,100,24,7Networks_LH_Default_PFC,prefrontal cortex,92.0259,0,0
+311,Yeo17: default B,93.6170212765958,51,17Networks_LH_DefaultB_PFCd,dorsal prefrontal cortex,93.8312,0,0
+312,Yeo7: default,52.1186440677966,24,7Networks_LH_Default_PFC,prefrontal cortex,100,0,0
+312,Yeo17: default B,67.0967741935484,52,17Networks_LH_DefaultB_PFCl,lateral prefrontal cortex,100,0,0
+313,Yeo7: control,94.7368421052632,43,7Networks_RH_Cont_PFCl,lateral prefrontal cortex,100,0,0
+313,Yeo17: control B,90.2702702702703,98,17Networks_RH_ContB_PFClv,lateral ventral prefrontal cortex,100,0,0
+314,Yeo7: default,99.1428571428571,50,7Networks_RH_Default_PFCdPFCm,dorsal prefrontal cortex medial prefrontal cortex,100,0,0
+314,Yeo17: default A,87.6068376068376,106,17Networks_RH_DefaultA_PFCm,medial prefrontal cortex,100,0,0
+315,Yeo7: control,71.9594594594595,43,7Networks_RH_Cont_PFCl,lateral prefrontal cortex,100,0,0
+315,Yeo17: control B,76.3392857142857,97,17Networks_RH_ContB_PFCld,lateral dorsal prefrontal cortex,100,0,0
+316,Yeo7: default,99.7126436781609,24,7Networks_LH_Default_PFC,prefrontal cortex,100,0,0
+316,Yeo17: default B,99.6655518394649,51,17Networks_LH_DefaultB_PFCd,dorsal prefrontal cortex,100,0,0
+317,Yeo7: default,76.6323024054983,24,7Networks_LH_Default_PFC,prefrontal cortex,100,0,0
+317,Yeo17: control B,41.8300653594771,41,17Networks_LH_ContB_PFClv,lateral ventral prefrontal cortex,100,0,0
+318,Yeo7: somatomotor,95.928338762215,2,7Networks_LH_SomMot,somatomotor,55.348,0,0
+318,Yeo17: somatomotor A,91.4429530201342,6,17Networks_LH_SomMotA,somatomotor A,53.211,0,0
+319,Yeo7: somatomotor,96.4285714285714,2,7Networks_LH_SomMot,somatomotor,91.8129,0,0
+319,Yeo17: somatomotor A,95.1008645533141,6,17Networks_LH_SomMotA,somatomotor A,91.5152,0,0
+320,Yeo7: somatomotor,81.2121212121212,28,7Networks_RH_SomMot,somatomotor,99.6269,0,0
+320,Yeo17: somatomotor B,58.2089552238806,67,17Networks_RH_SomMotB_Aud,auditory,81.1966,0,0
+321,Yeo7: control,89.2116182572614,16,7Networks_LH_Cont_PFCl,lateral prefrontal cortex,98.3721,0,0
+321,Yeo17: control B,76.9679300291545,41,17Networks_LH_ContB_PFClv,lateral ventral prefrontal cortex,100,0,0
+322,Yeo7: limbic,97.6608187134503,12,7Networks_LH_Limbic_TempPole,temporal pole,100,0,0
+322,Yeo17: limbic A,98.7951807228916,29,17Networks_LH_LimbicA_TempPole,temporal pole,100,0,0
+323,Yeo7: dorsal attention,93.8144329896907,30,7Networks_RH_DorsAttn_FEF,frontal eye fields,100,0,0
+323,Yeo17: dorsal attention B,99.5327102803738,73,17Networks_RH_DorsAttnB_FEF,frontal eye fields,100,0,0
+324,Yeo7: visual,100,1,7Networks_LH_Vis,visual,100,0,0
+324,Yeo17: central visual,100,2,17Networks_LH_VisCent_ExStr,extrastriate cortex,100,0,0
+325,Yeo7: default,81.4207650273224,25,7Networks_LH_Default_pCunPCC,precuneus posterior cingulate cortex,100,0,0
+325,Yeo17: control C,61.2676056338028,43,17Networks_LH_ContC_pCun,precuneus,83.908,0,0
+326,Yeo7: dorsal attention,92,3,7Networks_LH_DorsAttn_Post,posterior,100,0,0
+326,Yeo17: dorsal attention A,51.6129032258064,13,17Networks_LH_DorsAttnA_SPL,superior parietal lobule,100,0,0
+327,Yeo7: visual,100,27,7Networks_RH_Vis,visual,71.7949,0,0
+327,Yeo17: peripheral visual,75.7062146892655,60,17Networks_RH_VisPeri_StriCal,striate calcarine,67.1642,0,0
+328,Yeo7: default,98.3957219251337,48,7Networks_RH_Default_Temp,temporal,100,0,0
+328,Yeo17: default A,66.2280701754386,102,17Networks_RH_DefaultA_Temp,temporal,100,0,0
+329,Yeo7: visual,85,27,7Networks_RH_Vis,visual,100,0,0
+329,Yeo17: control C,53,100,17Networks_RH_ContC_pCun,precuneus,100,0,0
+330,Yeo7: default,100,24,7Networks_LH_Default_PFC,prefrontal cortex,84.9515,0,0
+330,Yeo17: default B,69.0909090909091,51,17Networks_LH_DefaultB_PFCd,dorsal prefrontal cortex,76.9737,0,0
+331,AAL3: Cerebellum_Crus1_R,51.4830508474576,-,-,-,-,0,-
+332,Yeo7: default,87.0748299319728,23,7Networks_LH_Default_Temp,temporal,100,0,0
+332,Yeo17: default B,89.8692810457516,49,17Networks_LH_DefaultB_Temp,temporal,100,0,0
+333,Yeo7: somatomotor,100,2,7Networks_LH_SomMot,somatomotor,100,0,0
+333,Yeo17: somatomotor B,100,7,17Networks_LH_SomMotB_Cent,central,63.1579,0,0
+334,Yeo7: control,85.4700854700855,43,7Networks_RH_Cont_PFCl,lateral prefrontal cortex,100,0,0
+334,Yeo17: salience / ventral attention B,64.2201834862385,83,17Networks_RH_SalVentAttnB_PFCl,lateral prefrontal cortex,100,0,0
+335,Yeo7: default,100,51,7Networks_RH_Default_pCunPCC,precuneus posterior cingulate cortex,100,0,0
+335,Yeo17: default A,100,105,17Networks_RH_DefaultA_pCunPCC,precuneus posterior cingulate cortex,100,0,0
+336,Yeo7: somatomotor,100,28,7Networks_RH_SomMot,somatomotor,100,0,0
+336,Yeo17: somatomotor B,100,64,17Networks_RH_SomMotB_Cent,central,66.6667,0,0
+337,Yeo7: salience / ventral attention,94.6428571428571,37,7Networks_RH_SalVentAttn_Med,medial,83.0189,0,0
+337,Yeo17: salience / ventral attention A,78.4615384615385,80,17Networks_RH_SalVentAttnA_FrMed,frontal medial,83.6601,0,0
+338,Yeo7: control,78.4023668639053,43,7Networks_RH_Cont_PFCl,lateral prefrontal cortex,100,0,0
+338,Yeo17: control B,94.4615384615385,98,17Networks_RH_ContB_PFClv,lateral ventral prefrontal cortex,100,0,0
+339,Yeo7: default,79.179810725552,50,7Networks_RH_Default_PFCdPFCm,dorsal prefrontal cortex medial prefrontal cortex,100,0,0
+339,Yeo17: salience / ventral attention B,51.2096774193548,83,17Networks_RH_SalVentAttnB_PFCl,lateral prefrontal cortex,100,0,0
+340,Yeo7: visual,58.498023715415,1,7Networks_LH_Vis,visual,100,0,0
+340,Yeo17: peripheral visual,50.8474576271186,5,17Networks_LH_VisPeri_ExStrSup,extra-striate superior,100,0,0
+341,AAL3: Cerebellum_Crus1_L,62.992125984252,-,-,-,-,0,-
+342,Yeo7: visual,100,27,7Networks_RH_Vis,visual,99.6805,0,0
+342,Yeo17: central visual,100,59,17Networks_RH_VisCent_ExStr,extrastriate cortex,84.8421,0,0
+343,Yeo7: visual,100,1,7Networks_LH_Vis,visual,53.5819,0,0
+343,Yeo17: central visual,100,2,17Networks_LH_VisCent_ExStr,extrastriate cortex,42.517,0,0
+344,Yeo7: salience / ventral attention,52.5,10,7Networks_LH_SalVentAttn_Med,medial,100,0,0
+344,Yeo17: salience / ventral attention A,70,21,17Networks_LH_SalVentAttnA_ParMed,parietal medial,100,0,0
+345,Yeo7: default,100,24,7Networks_LH_Default_PFC,prefrontal cortex,66.9951,0,0
+345,Yeo17: default A,94.5054945054945,48,17Networks_LH_DefaultA_PFCm,medial prefrontal cortex,70.3488,0,0
+346,Yeo7: default,95.3667953667954,25,7Networks_LH_Default_pCunPCC,precuneus posterior cingulate cortex,69.6356,0,0
+346,Yeo17: default A,87.280701754386,47,17Networks_LH_DefaultA_pCunPCC,precuneus posterior cingulate cortex,72.8643,0,0
+347,Yeo7: visual,100,1,7Networks_LH_Vis,visual,96.2963,0,0
+347,Yeo17: central visual,100,2,17Networks_LH_VisCent_ExStr,extrastriate cortex,95.9322,0,0
+348,AAL3: Cerebellum_8_R,93.8534278959811,-,-,-,-,0,-
+349,Yeo7: control,89.3364928909953,16,7Networks_LH_Cont_PFCl,lateral prefrontal cortex,100,0,0
+349,Yeo17: control A,62.1848739495798,34,17Networks_LH_ContA_PFCl,lateral prefrontal cortex,100,0,0
+350,Yeo7: control,43.1718061674009,19,7Networks_LH_Cont_pCun,precuneus,56.1224,0,0
+350,Yeo17: control C,84.1614906832298,100,17Networks_RH_ContC_pCun,precuneus,66.0517,0,0
+351,AAL3: Cerebellum_8_R,55.6485355648536,-,-,-,-,0,-
+352,Yeo7: default,52.4193548387097,24,7Networks_LH_Default_PFC,prefrontal cortex,100,0,0
+352,Yeo17: control B,78.1725888324873,41,17Networks_LH_ContB_PFClv,lateral ventral prefrontal cortex,100,0,0
+353,Yeo7: somatomotor,60.6060606060606,28,7Networks_RH_SomMot,somatomotor,100,0,0
+353,Yeo17: temporal parietal,100,114,17Networks_RH_TempPar,temporal parietal,100,0,0
+354,Yeo7: salience / ventral attention,48.4536082474227,34,7Networks_RH_SalVentAttn_FrOperIns,frontal operculum insula,100,0,0
+354,Yeo17: control A,63.7795275590551,93,17Networks_RH_ContA_PFCl,lateral prefrontal cortex,100,0,0
+355,AAL3: Cerebellum_8_L,86.8512110726644,-,-,-,-,0,-
+356,Yeo7: default,89.6103896103896,49,7Networks_RH_Default_PFCv,ventral prefrontal cortex,100,0,0
+356,Yeo17: default B,80.1418439716312,110,17Networks_RH_DefaultB_PFCv,ventral prefrontal cortex,100,0,0
+357,Yeo7: default,100,24,7Networks_LH_Default_PFC,prefrontal cortex,61.0895,0,0
+357,Yeo17: default B,96.5601965601966,51,17Networks_LH_DefaultB_PFCd,dorsal prefrontal cortex,74.5547,0,0
+358,Yeo7: control,49.5412844036697,15,7Networks_LH_Cont_PFCd,dorsal prefrontal cortex,100,0,0
+358,Yeo17: control A,84.2105263157895,33,17Networks_LH_ContA_PFCd,dorsal prefrontal cortex,100,0,0
+359,Yeo7: dorsal attention,100,3,7Networks_LH_DorsAttn_Post,posterior,100,0,0
+359,Yeo17: dorsal attention A,87.5,13,17Networks_LH_DorsAttnA_SPL,superior parietal lobule,100,0,0
+360,AAL3: NA,0,-,-,-,-,0,-
+361,Yeo7: dorsal attention,100,29,7Networks_RH_DorsAttn_Post,posterior,100,0,0
+361,Yeo17: control A,100,91,17Networks_RH_ContA_IPS,intraparietal sulcus,100,0,0
+362,AAL3: Cerebellum_Crus1_L,30.1829268292683,-,-,-,-,0,-
+363,Yeo7: visual,100,1,7Networks_LH_Vis,visual,100,0,0
+363,Yeo17: peripheral visual,100,3,17Networks_LH_VisPeri_StriCal,striate calcarine,98.1203,0,0
+364,Yeo7: control,68.1093394077449,16,7Networks_LH_Cont_PFCl,lateral prefrontal cortex,100,0,0
+364,Yeo17: salience / ventral attention B,46.0526315789474,25,17Networks_LH_SalVentAttnB_PFCl,lateral prefrontal cortex,100,0,0
+365,Yeo7: control,99.7560975609756,16,7Networks_LH_Cont_PFCl,lateral prefrontal cortex,100,0,0
+365,Yeo17: control B,84.7736625514403,41,17Networks_LH_ContB_PFClv,lateral ventral prefrontal cortex,100,0,0
+366,Yeo7: control,99.7368421052632,16,7Networks_LH_Cont_PFCl,lateral prefrontal cortex,100,0,0
+366,Yeo17: control A,89.0829694323144,34,17Networks_LH_ContA_PFCl,lateral prefrontal cortex,84.8039,0,0
+367,Yeo7: control,80.6122448979592,16,7Networks_LH_Cont_PFCl,lateral prefrontal cortex,100,0,0
+367,Yeo17: salience / ventral attention B,62.5570776255708,25,17Networks_LH_SalVentAttnB_PFCl,lateral prefrontal cortex,100,0,0
+368,Yeo7: default,76.555023923445,50,7Networks_RH_Default_PFCdPFCm,dorsal prefrontal cortex medial prefrontal cortex,100,0,0
+368,Yeo17: default A,50.6666666666667,104,17Networks_RH_DefaultA_PFCd,dorsal prefrontal cortex,100,0,0
+369,Yeo7: somatomotor,100,2,7Networks_LH_SomMot,somatomotor,57.5851,0,0
+369,Yeo17: somatomotor A,100,6,17Networks_LH_SomMotA,somatomotor A,57.5851,0,0
+370,Yeo7: visual,100,27,7Networks_RH_Vis,visual,100,0,0
+370,Yeo17: central visual,100,59,17Networks_RH_VisCent_ExStr,extrastriate cortex,100,0,0
+371,Yeo7: default,57.3529411764706,49,7Networks_RH_Default_PFCv,ventral prefrontal cortex,100,0,0
+371,Yeo17: default B,49.8257839721254,110,17Networks_RH_DefaultB_PFCv,ventral prefrontal cortex,100,0,0
+372,Yeo7: visual,100,27,7Networks_RH_Vis,visual,57.1429,0,0
+372,Yeo17: peripheral visual,100,62,17Networks_RH_VisPeri_ExStrSup,extra-striate superior,35.7702,0,0
+373,Yeo7: default,81.5950920245399,24,7Networks_LH_Default_PFC,prefrontal cortex,100,0,0
+373,Yeo17: default A,71.6417910447761,46,17Networks_LH_DefaultA_PFCd,dorsal prefrontal cortex,100,0,0
+374,Yeo7: default,71.3541666666667,50,7Networks_RH_Default_PFCdPFCm,dorsal prefrontal cortex medial prefrontal cortex,56.9343,0,0
+374,Yeo17: control B,51.3966480446927,99,17Networks_RH_ContB_PFCmp,medial posterior prefrontal cortex,90.2174,0,0
+375,Yeo7: control,94.2122186495177,43,7Networks_RH_Cont_PFCl,lateral prefrontal cortex,100,0,0
+375,Yeo17: salience / ventral attention B,95.9654178674351,83,17Networks_RH_SalVentAttnB_PFCl,lateral prefrontal cortex,100,0,0
+376,Yeo7: default,100,50,7Networks_RH_Default_PFCdPFCm,dorsal prefrontal cortex medial prefrontal cortex,60.6272,0,0
+376,Yeo17: default A,65.2694610778443,106,17Networks_RH_DefaultA_PFCm,medial prefrontal cortex,97.2477,0,0
+377,Yeo7: control,98.4848484848485,43,7Networks_RH_Cont_PFCl,lateral prefrontal cortex,100,0,0
+377,Yeo17: control B,100,98,17Networks_RH_ContB_PFClv,lateral ventral prefrontal cortex,100,0,0
+378,Yeo7: default,95.4446854663775,50,7Networks_RH_Default_PFCdPFCm,dorsal prefrontal cortex medial prefrontal cortex,88.6364,0,0
+378,Yeo17: default B,76.7195767195767,109,17Networks_RH_DefaultB_PFCd,dorsal prefrontal cortex,82.7586,0,0
+379,Yeo7: control,96.7567567567568,43,7Networks_RH_Cont_PFCl,lateral prefrontal cortex,100,0,0
+379,Yeo17: salience / ventral attention B,39.622641509434,84,17Networks_RH_SalVentAttnB_PFClv,lateral ventral prefrontal cortex,100,0,0
+380,Yeo7: control,95.906432748538,43,7Networks_RH_Cont_PFCl,lateral prefrontal cortex,100,0,0
+380,Yeo17: control B,64.5669291338583,97,17Networks_RH_ContB_PFCld,lateral dorsal prefrontal cortex,100,0,0
+381,Yeo7: default,94.6808510638298,24,7Networks_LH_Default_PFC,prefrontal cortex,100,0,0
+381,Yeo17: default A,46.8992248062016,46,17Networks_LH_DefaultA_PFCd,dorsal prefrontal cortex,100,0,0
+382,Yeo7: visual,80.4088586030664,27,7Networks_RH_Vis,visual,64.6186,0,0
+382,Yeo17: peripheral visual,69.8630136986301,62,17Networks_RH_VisPeri_ExStrSup,extra-striate superior,64.7059,0,0
+383,Yeo7: limbic,54.8543689320388,38,7Networks_RH_Limbic_OFC,orbital frontal cortex,100,0,0
+383,Yeo17: limbic B,58.5365853658537,89,17Networks_RH_LimbicB_OFC,orbital frontal cortex,100,0,0
+384,Yeo7: visual,87.6623376623377,1,7Networks_LH_Vis,visual,97.7778,0,0
+384,Yeo17: peripheral visual,63.4920634920635,5,17Networks_LH_VisPeri_ExStrSup,extra-striate superior,100,0,0
+385,Yeo7: control,97.6253298153034,16,7Networks_LH_Cont_PFCl,lateral prefrontal cortex,100,0,0
+385,Yeo17: control A,86.4285714285714,35,17Networks_LH_ContA_PFClv,lateral ventral prefrontal cortex,100,0,0
+386,Yeo7: default,34.6774193548387,23,7Networks_LH_Default_Temp,temporal,100,0,0
+386,Yeo17: limbic A,40.4761904761905,29,17Networks_LH_LimbicA_TempPole,temporal pole,100,0,0
+387,Yeo7: somatomotor,80.0963081861958,2,7Networks_LH_SomMot,somatomotor,77.5551,0,0
+387,Yeo17: somatomotor B,79.0123456790123,8,17Networks_LH_SomMotB_S2,S2,41.9643,0,0
+388,Yeo7: visual,100,1,7Networks_LH_Vis,visual,100,0,0
+388,Yeo17: central visual,100,2,17Networks_LH_VisCent_ExStr,extrastriate cortex,96.817,0,0
+389,Yeo7: limbic,100,38,7Networks_RH_Limbic_OFC,orbital frontal cortex,99.1489,0,0
+389,Yeo17: limbic B,100,89,17Networks_RH_LimbicB_OFC,orbital frontal cortex,98.3122,0,0
+390,Yeo7: default,100,47,7Networks_RH_Default_Par,parietal,100,0,0
+390,Yeo17: default A,85.7142857142857,103,17Networks_RH_DefaultA_IPL,inferior parietal lobule,100,0,0
+391,Yeo7: default,74.6376811594203,49,7Networks_RH_Default_PFCv,ventral prefrontal cortex,78.6408,0,0
+391,Yeo17: default B,53.3864541832669,110,17Networks_RH_DefaultB_PFCv,ventral prefrontal cortex,100,0,0
+392,Yeo7: control,50.6666666666667,43,7Networks_RH_Cont_PFCl,lateral prefrontal cortex,100,0,0
+392,Yeo17: control A,95.7446808510638,93,17Networks_RH_ContA_PFCl,lateral prefrontal cortex,100,0,0
+393,Yeo7: visual,46.5927099841521,27,7Networks_RH_Vis,visual,99.6599,0,0
+393,Yeo17: dorsal attention A,34.1304347826087,70,17Networks_RH_DorsAttnA_SPL,superior parietal lobule,92.3567,0,0
+394,Yeo7: visual,57.7557755775578,1,7Networks_LH_Vis,visual,100,0,0
+394,Yeo17: central visual,42.5675675675676,2,17Networks_LH_VisCent_ExStr,extrastriate cortex,100,0,0
+395,Yeo7: control,91.9921875,43,7Networks_RH_Cont_PFCl,lateral prefrontal cortex,100,0,0
+395,Yeo17: control A,76.0217983651226,93,17Networks_RH_ContA_PFCl,lateral prefrontal cortex,100,0,0
+396,Yeo7: default,64.0552995391705,48,7Networks_RH_Default_Temp,temporal,100,0,0
+396,Yeo17: default B,68.8442211055276,108,17Networks_RH_DefaultB_AntTemp,anterior temporal,100,0,0
+397,AAL3: Cerebellum_Crus1_R,37.3684210526316,-,-,-,-,0,-
+398,Yeo7: default,63.6752136752137,50,7Networks_RH_Default_PFCdPFCm,dorsal prefrontal cortex medial prefrontal cortex,100,0,0
+398,Yeo17: default B,44.0414507772021,109,17Networks_RH_DefaultB_PFCd,dorsal prefrontal cortex,100,0,0
+399,Yeo7: dorsal attention,40.5275779376499,3,7Networks_LH_DorsAttn_Post,posterior,100,0,0
+399,Yeo17: control C,53.4839924670433,43,17Networks_LH_ContC_pCun,precuneus,79.2254,0,0
+400,Yeo7: somatomotor,100,2,7Networks_LH_SomMot,somatomotor,100,0,0
+400,Yeo17: somatomotor B,60,7,17Networks_LH_SomMotB_Cent,central,100,0,0
+401,Yeo7: default,75.1937984496124,24,7Networks_LH_Default_PFC,prefrontal cortex,89.6907,0,0
+401,Yeo17: default B,70.8333333333333,51,17Networks_LH_DefaultB_PFCd,dorsal prefrontal cortex,91.7647,0,0
+402,Yeo7: default,44.1860465116279,24,7Networks_LH_Default_PFC,prefrontal cortex,100,0,0
+402,Yeo17: default B,50,51,17Networks_LH_DefaultB_PFCd,dorsal prefrontal cortex,100,0,0
+403,Yeo7: visual,59.9562363238512,27,7Networks_RH_Vis,visual,100,0,0
+403,Yeo17: dorsal attention A,66.3663663663664,68,17Networks_RH_DorsAttnA_TempOcc,temporal occipital,100,0,0
+404,Yeo7: default,99.3527508090615,48,7Networks_RH_Default_Temp,temporal,100,0,0
+404,Yeo17: default A,73.2758620689655,102,17Networks_RH_DefaultA_Temp,temporal,100,0,0
+405,Yeo7: dorsal attention,100,4,7Networks_LH_DorsAttn_FEF,frontal eye fields,100,0,0
+405,Yeo17: dorsal attention B,99.1935483870968,16,17Networks_LH_DorsAttnB_FEF,frontal eye fields,100,0,0
+406,Yeo7: dorsal attention,92.1348314606742,3,7Networks_LH_DorsAttn_Post,posterior,100,0,0
+406,Yeo17: dorsal attention A,62.7049180327869,11,17Networks_LH_DorsAttnA_TempOcc,temporal occipital,100,0,0
+407,Yeo7: control,57.7358490566038,16,7Networks_LH_Cont_PFCl,lateral prefrontal cortex,100,0,0
+407,Yeo17: control A,77.6315789473684,34,17Networks_LH_ContA_PFCl,lateral prefrontal cortex,100,0,0
+408,Yeo7: dorsal attention,100,30,7Networks_RH_DorsAttn_FEF,frontal eye fields,100,0,0
+408,Yeo17: dorsal attention B,100,73,17Networks_RH_DorsAttnB_FEF,frontal eye fields,100,0,0
+409,Yeo7: control,82.5174825174825,43,7Networks_RH_Cont_PFCl,lateral prefrontal cortex,100,0,0
+409,Yeo17: control B,65.979381443299,97,17Networks_RH_ContB_PFCld,lateral dorsal prefrontal cortex,100,0,0
+410,Yeo7: somatomotor,84,28,7Networks_RH_SomMot,somatomotor,78.5714,0,0
+410,Yeo17: somatomotor A,49.1525423728814,63,17Networks_RH_SomMotA,somatomotor A,100,0,0
+411,Yeo7: control,60.2996254681648,16,7Networks_LH_Cont_PFCl,lateral prefrontal cortex,100,0,0
+411,Yeo17: control A,93.6395759717314,34,17Networks_LH_ContA_PFCl,lateral prefrontal cortex,100,0,0
+412,Yeo7: limbic,100,11,7Networks_LH_Limbic_OFC,orbital frontal cortex,100,0,0
+412,Yeo17: limbic B,100,30,17Networks_LH_LimbicB_OFC,orbital frontal cortex,100,0,0
+413,Yeo7: visual,100,27,7Networks_RH_Vis,visual,100,0,0
+413,Yeo17: peripheral visual,100,60,17Networks_RH_VisPeri_StriCal,striate calcarine,100,0,0
+414,Yeo7: default,92.8825622775801,24,7Networks_LH_Default_PFC,prefrontal cortex,89.6552,0,0
+414,Yeo17: default B,94.7368421052632,51,17Networks_LH_DefaultB_PFCd,dorsal prefrontal cortex,87.963,0,0
+415,Yeo7: default,82.7485380116959,24,7Networks_LH_Default_PFC,prefrontal cortex,100,0,0
+415,Yeo17: default B,89.6875,53,17Networks_LH_DefaultB_PFCv,ventral prefrontal cortex,100,0,0
+416,Yeo7: control,92.8205128205128,46,7Networks_RH_Cont_PFCmp,medial posterior prefrontal cortex,51.3812,0,0
+416,Yeo17: control B,65.2173913043478,42,17Networks_LH_ContB_PFCmp,medial posterior prefrontal cortex,57.3333,0,0
+417,Yeo7: somatomotor,92.7272727272727,28,7Networks_RH_SomMot,somatomotor,100,0,0
+417,Yeo17: somatomotor A,76.1904761904762,63,17Networks_RH_SomMotA,somatomotor A,100,0,0
+418,Yeo7: visual,100,27,7Networks_RH_Vis,visual,83.4873,0,0
+418,Yeo17: central visual,99.4082840236686,59,17Networks_RH_VisCent_ExStr,extrastriate cortex,54.0179,0,0
+419,Yeo7: visual,100,1,7Networks_LH_Vis,visual,99.2727,0,0
+419,Yeo17: central visual,86.6847826086957,1,17Networks_LH_VisCent_Striate,striate cortex,57.3668,0,0
+420,Yeo7: control,95.609756097561,43,7Networks_RH_Cont_PFCl,lateral prefrontal cortex,100,0,0
+420,Yeo17: control B,73.0434782608696,97,17Networks_RH_ContB_PFCld,lateral dorsal prefrontal cortex,100,0,0
+421,Yeo7: visual,100,27,7Networks_RH_Vis,visual,97.561,0,0
+421,Yeo17: central visual,98.1949458483755,59,17Networks_RH_VisCent_ExStr,extrastriate cortex,64.3382,0,0
+422,Yeo7: limbic,98.5611510791367,12,7Networks_LH_Limbic_TempPole,temporal pole,100,0,0
+422,Yeo17: limbic A,97.3684210526316,29,17Networks_LH_LimbicA_TempPole,temporal pole,100,0,0
+423,Yeo7: somatomotor,100,2,7Networks_LH_SomMot,somatomotor,100,0,0
+423,Yeo17: somatomotor A,100,6,17Networks_LH_SomMotA,somatomotor A,100,0,0
+424,Yeo7: somatomotor,80.3921568627451,2,7Networks_LH_SomMot,somatomotor,100,0,0
+424,Yeo17: somatomotor B,77.6892430278884,10,17Networks_LH_SomMotB_Aud,auditory,50.2564,0,0
